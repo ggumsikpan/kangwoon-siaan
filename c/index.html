@@ -471,5 +471,6 @@ footer nav{flex-wrap:wrap}footer .wrap>div{min-width:0;max-width:100%}
   gsap.utils.toArray('[data-par]').forEach(function(img){gsap.fromTo(img,{yPercent:-12},{yPercent:0,ease:'none',scrollTrigger:{trigger:img.parentNode,start:'top bottom',end:'bottom top',scrub:true}})});
 })();
 </script>
+<script>if('IntersectionObserver' in window){[].forEach.call(document.querySelectorAll('video'),function(v){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}else{v.pause()}})},{threshold:.05}).observe(v)})}</script>
 </body>
 </html>
