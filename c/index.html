@@ -77,8 +77,8 @@ h1,h2,h3{font-weight:800;letter-spacing:-.04em;line-height:1.25}
 @keyframes fill{to{width:100%}}
 .hero .rt{position:relative;overflow:hidden;background:var(--soft)}
 .hero .sl{position:absolute;inset:0;clip-path:inset(0 0 0 100%);transition:clip-path 1.1s cubic-bezier(.7,0,.2,1);z-index:1}
-.hero .sl img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 7s ease-out}
-.hero .sl.on{clip-path:inset(0);z-index:2}.hero .sl.on img{transform:scale(1)}
+.hero .sl img,.hero .sl video{width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 7s ease-out;display:block}
+.hero .sl.on{clip-path:inset(0);z-index:2}.hero .sl.on img,.hero .sl.on video{transform:scale(1)}
 .hero .sl.was{clip-path:inset(0);z-index:1}
 .hero .since{position:absolute;right:0;bottom:0;z-index:3;background:#fff;padding:22px 34px 18px 30px;display:flex;align-items:baseline;gap:16px}
 .hero .since b{font-family:var(--en);font-weight:800;font-size:54px;line-height:1;color:var(--blue);letter-spacing:-.03em}
@@ -180,7 +180,7 @@ h1,h2,h3{font-weight:800;letter-spacing:-.04em;line-height:1.25}
 .wp .g{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(36px,5vw,90px);align-items:center}
 .wp .ph{position:relative}
 .wp .ph .a{aspect-ratio:16/11;overflow:hidden}
-.wp .ph .a img{width:100%;height:116%;object-fit:cover;object-position:50% 100%}
+.wp .ph .a img{width:100%;height:116%;object-fit:cover;object-position:62% 50%}
 .wp .ph .b{position:absolute;right:-34px;bottom:-44px;width:44%;aspect-ratio:4/3;overflow:hidden;border:10px solid #fff}
 .wp .ph .b img{width:100%;height:100%;object-fit:cover;object-position:28% 50%}
 .wp .aw{display:inline-block;background:var(--navy);color:#fff;padding:14px 22px;font-size:18px;font-weight:700;margin:26px 0 8px}
@@ -279,9 +279,9 @@ footer nav{flex-wrap:wrap}footer .wrap>div{min-width:0;max-width:100%}
     <div class="nav" id="hnav"><button class="on"><i></i>01</button><button><i></i>02</button><button><i></i>03</button></div>
   </div>
   <div class="rt">
-    <div class="sl on"><img src="../assets/img/hq-day.webp" alt="강운공업 본사" style="object-position:72% 50%"></div>
-    <div class="sl"><img src="../assets/img/campus.webp" alt="강운공업 본사 전경" style="object-position:64% 50%"></div>
-    <div class="sl"><img src="../assets/img/lobby.webp" alt="강운공업 본사 로비" style="object-position:40% 100%"></div>
+    <div class="sl on"><video autoplay muted loop playsinline preload="auto" poster="../assets/img/lobby.webp" src="../assets/video/lobby.mp4" style="object-position:42% 100%" aria-label="강운공업 본사 로비"></video></div>
+    <div class="sl"><img src="../assets/img/hq-day.webp" alt="강운공업 본사" style="object-position:72% 50%"></div>
+    <div class="sl"><img src="../assets/img/entrance.webp" alt="강운공업 본사 입구" style="object-position:68% 50%"></div>
     <div class="since"><b>1979</b><span>공장 자동화 설비<br>전문기업으로 출범</span></div>
   </div>
 </section>
@@ -304,16 +304,16 @@ footer nav{flex-wrap:wrap}footer .wrap>div{min-width:0;max-width:100%}
         <button>R&amp;D<svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></button>
       </div>
       <div class="panes" id="panes">
-        <div class="pane on"><div class="im"><img src="../assets/img/def-hero.webp" alt="" style="object-position:62% 50%"><span>Defence</span></div>
+        <div class="pane on"><div class="im"><img src="../assets/img/def-6.webp" alt=""><span>Defence</span></div>
           <div class="tx"><div><p>40여 년간의 방산 설비 설계·제작 노하우를 바탕으로 로켓, 탄약의 창정비, 비군사화 등 방산 설비 분야에서 자리매김하고 있습니다.</p><a class="go" href="#">방산 자세히 보기 <svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></a></div>
           <ul><li>ROCKET</li><li>ROCKET POD</li><li>SHELL</li><li>HAND GRENADE</li><li>40MM BOMBLET</li><li>창정비</li><li>비군사화</li></ul></div></div>
         <div class="pane"><div class="im"><img src="../assets/img/fac-5.webp" alt=""><span>Factory Automation System</span></div>
           <div class="tx"><div><p>1979년부터 시작된 공장자동화 분야의 노하우는 고객 여러분께 신뢰와 믿음을 드립니다. 설계, 제작, 설치, 양산까지 함께합니다.</p><a class="go" href="#">공장 자동화 설비 자세히 보기 <svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></a></div>
           <ul><li>산업용 화학 제조 장비</li><li>MINING EXPLOSIVE</li><li>광케이블 제조설비</li><li>시험 장비</li><li>자동차 부품 조립장비</li></ul></div></div>
-        <div class="pane"><div class="im"><img src="../assets/img/fire-hero.webp" alt="" style="object-position:82% 50%"><span>Automatic Fire Extinguishing System</span></div>
+        <div class="pane"><div class="im"><img src="../assets/img/finex-8.webp" alt=""><span>Automatic Fire Extinguishing System</span></div>
           <div class="tx"><div><p>(주)한화의 방위산업 및 우주항공 분야 첨단기술을 기반으로 국내 최초로 고체에어로졸 자동소화시스템을 개발하였으며, 소화약제 국산화로 관련 산업을 선도하고 있습니다.</p><a class="go" href="#finex">자동 소화시스템 자세히 보기 <svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></a></div>
           <ul><li>단독형</li><li>연동형</li><li>전기식</li><li>휴대용 투척식</li><li>선박용 무인기관실</li></ul></div></div>
-        <div class="pane"><div class="im"><img src="../assets/img/rd-3.webp" alt=""><span>Research &amp; Development</span></div>
+        <div class="pane"><div class="im"><img src="../assets/img/office.webp" alt="" style="object-position:30% 50%"><span>Research &amp; Development</span></div>
           <div class="tx"><div><p>국내 최초로 고체에어로졸 소화약제를 독자 개발한 강운의 연구진은 이차전지·ESS를 포함한 다양한 분야로 적용범위를 넓히기 위해 끊임없이 연구 개발하고 있습니다.</p><a class="go" href="#">R&amp;D 자세히 보기 <svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></a></div>
           <ul><li>이차전지 및 ESS 화재</li><li>센서 및 제어시스템</li><li>디지털 트윈</li></ul></div></div>
       </div>
@@ -345,7 +345,7 @@ footer nav{flex-wrap:wrap}footer .wrap>div{min-width:0;max-width:100%}
 
 <section class="sec fx" id="finex">
   <div class="wrap">
-    <div class="head"><div><div class="lab" data-r>FineX Automatic Fire Extinguishing</div><h2 class="tt" data-r>불이 나면, 스스로 끕니다</h2></div>
+    <div class="head"><div><div class="lab" data-r>FineX Automatic Fire Extinguishing</div><h2 class="tt" data-r>국내 최초 고체에어로졸<br>자동소화시스템</h2></div>
       <div data-r><p>고체에어로졸 소화기는 인체에 무해하고 오존층 파괴지수가 zero인 친환경 자동소화 시스템입니다.</p><div class="cn" style="margin-top:24px"><button class="pv" aria-label="이전"><svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></button><button class="nx" aria-label="다음"><svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></button></div></div></div>
   </div>
   <div class="cards" id="cards">
@@ -375,7 +375,7 @@ footer nav{flex-wrap:wrap}footer .wrap>div{min-width:0;max-width:100%}
 
 <section class="sec wp" id="workplace">
   <div class="wrap g">
-    <div class="ph" data-r><div class="a"><img src="../assets/img/lobby.webp" alt="강운공업 본사 로비" data-par></div><div class="b"><img src="../assets/img/office.webp" alt="사무공간"></div></div>
+    <div class="ph" data-r><div class="a"><img src="../assets/img/campus.webp" alt="강운공업 본사 전경" data-par></div><div class="b"><img src="../assets/img/office.webp" alt="사무공간"></div></div>
     <div>
       <div class="lab" data-r>Workplace</div>
       <h2 class="tt" data-r>인천에서 가장<br>아름다운 공장</h2>
@@ -407,7 +407,7 @@ footer nav{flex-wrap:wrap}footer .wrap>div{min-width:0;max-width:100%}
     <div class="g" data-r>
       <div class="tx">
         <div class="lab">Contact</div>
-        <h2 class="tt">무엇이든 편하게<br>문의해 주세요</h2>
+        <h2 class="tt">문의하기</h2>
         <a class="tel" href="tel:0328205000">032-820-5000</a>
         <dl><div><dt>주소</dt><dd>인천광역시 미추홀구 주염로73번길 17 (주안동)</dd></div><div><dt>팩스</dt><dd>032-820-5001</dd></div><div><dt>메일</dt><dd>kwic@kangwoon.co.kr</dd></div></dl>
         <div class="bt"><a class="btn b" href="#">문의하기 <svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></a><a class="btn" href="https://map.naver.com/p/search/%EA%B0%95%EC%9A%B4%EA%B3%B5%EC%97%85" target="_blank" rel="noopener">오시는 길</a></div>

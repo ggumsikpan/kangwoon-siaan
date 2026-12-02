@@ -49,7 +49,8 @@ h1,h2,h3{font-weight:800;letter-spacing:-.045em;line-height:1.12}
 
 /* hero */
 .hero{position:relative;height:100vh;min-height:740px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}
-.hero .ph{position:absolute;inset:0;background:url(../assets/img/hq-dusk.webp) 70% 42%/cover;filter:grayscale(1) contrast(1.12) brightness(.78);transform:scale(1.04)}
+.hero .ph{position:absolute;inset:0;background:url(../assets/img/hq-day.webp) 50% 40%/cover;filter:grayscale(1) contrast(1.2) brightness(.58);transform:scale(1.04)}
+.hero .ph video{width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block}
 .hero .tint{position:absolute;inset:0;background:linear-gradient(100deg,#080808 6%,rgba(8,8,8,.8) 38%,rgba(8,8,8,.25) 70%,rgba(8,8,8,.5) 100%),linear-gradient(0deg,#080808 0%,rgba(8,8,8,0) 46%)}
 
 .hero .body{position:relative;z-index:2;padding:0 var(--pad) 54px;display:grid;grid-template-columns:1fr auto;gap:60px;align-items:end}
@@ -163,7 +164,7 @@ h1,h2,h3{font-weight:800;letter-spacing:-.045em;line-height:1.12}
 
 /* hq */
 .hq{position:relative;height:min(92vh,820px);overflow:hidden;border-bottom:1px solid var(--line)}
-.hq img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;object-position:50% 92%}
+.hq video{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;object-position:50% 92%}
 .hq::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,8,11,.94),rgba(6,8,11,.05) 58%)}
 .hq .in{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:0 var(--pad) 56px;display:flex;justify-content:space-between;align-items:flex-end;gap:40px}
 .hq h2{font-size:clamp(34px,4.4vw,72px);margin-top:20px}
@@ -223,7 +224,7 @@ footer nav{flex-wrap:wrap}footer .wrap>div{min-width:0;max-width:100%}
 
 <main id="top">
 <section class="hero">
-  <div class="ph"></div><div class="tint"></div>
+  <div class="ph"><video autoplay muted loop playsinline preload="auto" poster="../assets/img/hq-day.webp" src="../assets/video/day.mp4"></video></div><div class="tint"></div>
   <div class="body">
     <div>
       <div class="kicker mono" data-h>Kangwoon Industrial Co., Ltd. <b>/ Since 1979</b></div>
@@ -260,7 +261,7 @@ footer nav{flex-wrap:wrap}footer .wrap>div{min-width:0;max-width:100%}
     <article class="sl">
       <div class="tx"><div class="no">01</div><div><div class="ent mono" style="color:var(--ac)">Defence</div><h3>방산</h3><p>40여 년간의 방산 설비 설계·제작 노하우를 바탕으로 로켓, 탄약의 제조부터 창정비, 비군사화까지 전 공정 설비를 공급합니다.</p>
         <ul><li>탄두, 추진기관 제조 설비<span>ROCKET</span></li><li>발사관, 발사대 조립 설비<span>ROCKET POD</span></li><li>탄약 공급 시험 설비<span>창정비</span></li></ul></div></div>
-      <div class="im"><img src="../assets/img/def-hero.webp" alt="" style="object-position:62% 50%"><i class="mk a"></i><i class="mk b"></i><i class="mk c"></i><div class="cap mono">KW—01 / Defence</div></div>
+      <div class="im"><img src="../assets/img/def-6.webp" alt=""><i class="mk a"></i><i class="mk b"></i><i class="mk c"></i><div class="cap mono">KW—01 / Defence</div></div>
     </article>
     <article class="sl">
       <div class="tx"><div class="no">02</div><div><div class="ent mono" style="color:var(--ac)">Factory Automation System</div><h3>공장 자동화 설비</h3><p>1979년부터 시작된 공장자동화 분야의 노하우. 설계, 제작, 설치, 양산에 이르기까지 고객이 만족할 때까지 최선을 다합니다.</p>
@@ -270,12 +271,12 @@ footer nav{flex-wrap:wrap}footer .wrap>div{min-width:0;max-width:100%}
     <article class="sl">
       <div class="tx"><div class="no">03</div><div><div class="ent mono" style="color:var(--ac)">Automatic Fire Extinguishing System</div><h3>자동 소화시스템</h3><p>(주)한화의 방위산업 및 우주항공 분야 첨단기술을 기반으로 국내 최초 고체에어로졸 자동소화시스템을 개발했습니다. 소화약제 국산화로 관련 산업을 선도합니다.</p>
         <ul><li>단독형, 연동형, 전기식<span>자동 소화기</span></li><li>휴대용 투척식 소화기<span>국내 최초</span></li><li>선박용 무인기관실 자동소화장치<span>MARINE</span></li></ul></div></div>
-      <div class="im"><img src="../assets/img/fire-hero.webp" alt="" style="object-position:80% 50%"><i class="mk a"></i><i class="mk b"></i><i class="mk c"></i><div class="cap mono">KW—03 / Fire Extinguishing</div></div>
+      <div class="im"><img src="../assets/img/finex-8.webp" alt=""><i class="mk a"></i><i class="mk b"></i><i class="mk c"></i><div class="cap mono">KW—03 / Fire Extinguishing</div></div>
     </article>
     <article class="sl">
       <div class="tx"><div class="no">04</div><div><div class="ent mono" style="color:var(--ac)">Research &amp; Development</div><h3>R&amp;D</h3><p>국내 최초로 고체에어로졸 소화약제를 독자 개발한 연구진이 이차전지·ESS를 포함한 다양한 분야로 적용범위를 넓히고 있습니다.</p>
         <ul><li>이차전지 및 ESS 화재<span>소화약제, 시스템</span></li><li>센서 및 제어시스템<span>AI 기반</span></li><li>디지털 트윈<span>화재 예측</span></li></ul></div></div>
-      <div class="im"><img src="../assets/img/rd-1.webp" alt=""><i class="mk a"></i><i class="mk b"></i><i class="mk c"></i><div class="cap mono">KW—04 / R&amp;D</div></div>
+      <div class="im"><img src="../assets/img/office.webp" alt="" style="object-position:30% 50%"><i class="mk a"></i><i class="mk b"></i><i class="mk c"></i><div class="cap mono">KW—04 / R&amp;D</div></div>
     </article>
   </div>
 </section>
@@ -334,7 +335,7 @@ footer nav{flex-wrap:wrap}footer .wrap>div{min-width:0;max-width:100%}
 </section>
 
 <section class="hq" id="hq">
-  <img src="../assets/img/lobby.webp" alt="강운공업 본사 로비" data-par>
+  <video autoplay muted loop playsinline preload="auto" poster="../assets/img/lobby.webp" src="../assets/video/lobby.mp4" data-par aria-label="강운공업 본사 로비"></video>
   <div class="in">
     <div><div class="mono" data-r><b>06</b> — Workplace / 2022 인천광역시 건축상 우수상</div><h2 data-r>인천에서 가장<br>아름다운 공장</h2></div>
     <ul data-r><li>카페테리아</li><li>헬스장</li><li>스크린골프장</li><li>레크레이션룸</li><li>노래방/연주실</li><li>성과공유제도</li><li>학자금 지원</li></ul>

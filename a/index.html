@@ -57,8 +57,9 @@ h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.03em;line-hei
 
 /* hero */
 .hero{position:relative;height:100vh;min-height:720px;color:#fff;overflow:hidden;background:var(--navy)}
-.hero .bg{position:absolute;inset:-4%;background:url(../assets/img/hq-dusk.webp) 62% 40%/cover no-repeat;animation:kb 22s ease-out forwards}
-@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
+.hero .bg{position:absolute;inset:0;background:url(../assets/img/hq-dusk.webp) 62% 40%/cover no-repeat}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 40%}
+
 .hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(7,15,27,.9) 0%,rgba(7,15,27,.66) 34%,rgba(7,15,27,.12) 66%,rgba(7,15,27,.2) 100%),linear-gradient(0deg,rgba(7,15,27,.88) 0%,rgba(7,15,27,0) 38%)}
 .hero .in{position:relative;z-index:2;height:100%;max-width:1680px;margin:0 auto;padding:0 var(--pad);display:flex;flex-direction:column;justify-content:center}
 .hero .eyebrow{color:var(--brass2)}
@@ -163,7 +164,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.03em;line-hei
 /* space */
 .space{position:relative;color:#fff;background:var(--navy)}
 .space .ph{height:min(100vh,860px);overflow:hidden;position:relative}
-.space .ph img{width:100%;height:124%;object-fit:cover;object-position:50% 100%}
+.space .ph video{width:100%;height:124%;object-fit:cover;object-position:50% 100%;display:block}
 .space .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(7,15,27,.92) 0%,rgba(7,15,27,.1) 55%)}
 .space .cap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding-bottom:70px}
 .space .cap .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:50px}
@@ -248,7 +249,7 @@ footer .fam{border:1px solid rgba(255,255,255,.3);padding:12px 20px;color:#fff;d
   .gal .g{grid-template-columns:1fr}
   .hd .ask{display:none}
 }
-@media (prefers-reduced-motion:reduce){.hero .bg{animation:none}}
+@media (prefers-reduced-motion:reduce){.hero video,.space video{display:none}}
 .btn,.more{white-space:nowrap}
 @media (max-width:640px){body{font-size:17px}.btn{height:54px;padding:0 22px;font-size:16px}.hero h1{font-size:37px}.hero .cta{flex-wrap:wrap}.news .list a{grid-template-columns:104px 1fr;gap:16px}.ct dd.tel{font-size:32px}.ct dl div{grid-template-columns:86px 1fr}.yr{flex-basis:78vw}.nums{grid-template-columns:1fr}.nums div{border-right:0!important;padding-left:0!important}.sign strong{font-size:22px}}
 footer nav{flex-wrap:wrap}footer .wrap>div{min-width:0;max-width:100%}
@@ -260,7 +261,7 @@ footer nav{flex-wrap:wrap}footer .wrap>div{min-width:0;max-width:100%}
   <div class="in">
     <a class="logo" href="#top" aria-label="강운공업주식회사"><img class="wh" src="../assets/img/logo-white.png" alt="강운공업주식회사"><img class="dk" src="../assets/img/logo.png" alt=""></a>
     <ul class="gnb">
-      <li><a href="#about">회사소개</a></li>
+      <li><a href="about.html">회사소개</a></li>
       <li><a href="#business">사업영역</a></li>
       <li><a href="#history">연혁</a></li>
       <li><a href="#finex">파인엑스</a></li>
@@ -273,14 +274,14 @@ footer nav{flex-wrap:wrap}footer .wrap>div{min-width:0;max-width:100%}
 
 <main id="top">
 <section class="hero">
-  <div class="bg"></div>
+  <div class="bg"></div><video autoplay muted loop playsinline preload="auto" poster="../assets/img/hq-dusk.webp" src="../assets/video/dusk.mp4"></video>
   <div class="in">
     <div class="eyebrow" data-h>Since 1979, Incheon</div>
     <h1><span class="ln"><span>보이지 않는 곳에서</span></span><span class="ln"><span>지키겠습니다</span></span></h1>
-    <p class="lead" data-h>방산 설비, 공장 자동화, 자동 소화시스템.<br>1979년부터 한 길을 걸어온 강운공업입니다.</p>
+    <p class="lead" data-h>방산, 공장 자동화 설비, 자동 소화시스템의 선도기업.<br>혁신을 통해 성장하는 기업, 강운공업입니다.</p>
     <div class="cta" data-h>
       <a class="btn fill" href="#business">사업영역 보기 <svg viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 5h20M16 1l4 4-4 4"/></svg></a>
-      <a class="btn line" href="#about">회사소개</a>
+      <a class="btn line" href="about.html">회사소개</a>
     </div>
   </div>
   <div class="facts">
@@ -297,7 +298,7 @@ footer nav{flex-wrap:wrap}footer .wrap>div{min-width:0;max-width:100%}
   <div class="wrap grid">
     <figure data-r>
       <div class="ph"><img src="../assets/img/entrance.webp" alt="강운공업 본사 입구" data-par></div>
-      <figcaption><b>1979</b>강운기공사로 출발해<br>반세기 가까이 이어온 기술</figcaption>
+      <figcaption><b>1979</b>강운기공사 설립<br>서울특별시 문래동</figcaption>
     </figure>
     <div>
       <div class="eyebrow" data-r>CEO Message</div>
@@ -305,7 +306,7 @@ footer nav{flex-wrap:wrap}footer .wrap>div{min-width:0;max-width:100%}
       <p data-r>우리 회사는 1979년 3월에 출범하여 반세기 동안 공장자동화 설비 전문기업의 길을 걷고 있습니다. 로켓이나 탄약 등의 제조설비는 물론 창정비와 비군사화까지 공급하며, 전체 공정을 아우르는 방산제조 전문 설비업체로 굳건하게 자리매김하였습니다.</p>
       <p data-r>이제 그동안 쌓아온 기술과 경험을 바탕으로 고체에어로졸 소화 시스템을 개발하여 국민의 안전 지킴이 노릇을 자처하려 합니다.</p>
       <div class="sign" data-r><img src="../assets/img/ceo.webp" alt="김춘식 대표이사"><div><small>강운공업주식회사 대표이사</small><strong>김춘식</strong></div></div>
-      <a class="more" href="#" data-r>CEO 인사말 전문 보기 <svg viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 5h20M16 1l4 4-4 4"/></svg></a>
+      <a class="more" href="about.html#ceo" data-r>CEO 인사말 전문 보기 <svg viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 5h20M16 1l4 4-4 4"/></svg></a>
     </div>
   </div>
 </section>
@@ -313,16 +314,16 @@ footer nav{flex-wrap:wrap}footer .wrap>div{min-width:0;max-width:100%}
 <section class="biz" id="business">
   <div class="wrap top">
     <div><div class="eyebrow" data-r>Business</div><h2 class="h2" data-r>설계부터 제작, 설치, 양산까지</h2></div>
-    <p data-r>고객이 만족할 때까지 최선을 다합니다. 네 가지 사업영역에서 쌓아 온 강운공업의 기술을 소개합니다.</p>
+    <p data-r>방산, 공장 자동화 설비, 자동 소화시스템, R&amp;D. 강운공업의 네 가지 사업영역입니다.</p>
   </div>
   <div class="panels" id="panels">
     <article class="panel on">
-      <div class="im" style="background-image:url(../assets/img/def-hero.webp);background-position:60% 50%"></div>
+      <div class="im" style="background-image:url(../assets/img/def-6.webp)"></div>
       
       <div class="tx"><span class="en">Defence</span><h3>방산</h3>
         <div class="det"><p>40여 년간의 방산 설비 설계·제작 노하우를 바탕으로 로켓, 탄약의 제조설비부터 창정비, 비군사화까지 전체 공정을 아우릅니다.</p>
         <ul><li>ROCKET</li><li>ROCKET POD</li><li>SHELL</li><li>HAND GRENADE</li><li>40MM BOMBLET</li><li>창정비</li><li>비군사화</li></ul>
-        <a class="more" href="#">자세히 보기 <svg viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 5h20M16 1l4 4-4 4"/></svg></a></div></div>
+        <a class="more" href="defence.html">자세히 보기 <svg viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 5h20M16 1l4 4-4 4"/></svg></a></div></div>
     </article>
     <article class="panel">
       <div class="im" style="background-image:url(../assets/img/fac-1.webp)"></div>
@@ -333,7 +334,7 @@ footer nav{flex-wrap:wrap}footer .wrap>div{min-width:0;max-width:100%}
         <a class="more" href="#">자세히 보기 <svg viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 5h20M16 1l4 4-4 4"/></svg></a></div></div>
     </article>
     <article class="panel">
-      <div class="im" style="background-image:url(../assets/img/fire-hero.webp);background-position:78% 50%"></div>
+      <div class="im" style="background-image:url(../assets/img/finex-8.webp)"></div>
       
       <div class="tx"><span class="en">Fire System</span><h3>자동 소화시스템</h3>
         <div class="det"><p>(주)한화의 방위산업 및 우주항공 분야 첨단기술을 기반으로 국내 최초로 고체에어로졸 자동소화시스템을 개발하였으며, 소화약제 국산화로 관련 산업을 선도하고 있습니다.</p>
@@ -341,7 +342,7 @@ footer nav{flex-wrap:wrap}footer .wrap>div{min-width:0;max-width:100%}
         <a class="more" href="#finex">자세히 보기 <svg viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 5h20M16 1l4 4-4 4"/></svg></a></div></div>
     </article>
     <article class="panel">
-      <div class="im" style="background-image:url(../assets/img/rd-3.webp)"></div>
+      <div class="im" style="background-image:url(../assets/img/office.webp);background-position:30% 50%"></div>
       
       <div class="tx"><span class="en">R&amp;D Center</span><h3>R&amp;D</h3>
         <div class="det"><p>국내 최초로 고체에어로졸 소화약제를 독자 개발한 강운의 연구진은 이차전지·ESS를 포함한 다양한 분야로 적용범위를 넓히기 위해 끊임없이 연구 개발하고 있습니다.</p>
@@ -355,7 +356,7 @@ footer nav{flex-wrap:wrap}footer .wrap>div{min-width:0;max-width:100%}
   <div class="wrap grid">
     <div>
       <div class="eyebrow" data-r>Trust</div>
-      <h2 class="h2" data-r>신뢰는 기록으로 남습니다</h2>
+      <h2 class="h2" data-r>인증 및 수상</h2>
       <div class="nums">
         <div data-r><b>1979</b><strong>설립</strong><span>강운기공사 설립, 서울 문래동</span></div>
         <div data-r><b>4<small>회</small></b><strong>(주)한화 최우수 기업 선정</strong><span>2012, 2013, 2021, 2022</span></div>
@@ -370,7 +371,7 @@ footer nav{flex-wrap:wrap}footer .wrap>div{min-width:0;max-width:100%}
 
 <section class="hist" id="history">
   <div class="wrap top">
-    <div><div class="eyebrow" data-r>History</div><h2 class="h2" data-r>1979년, 문래동에서 시작한 길</h2></div>
+    <div><div class="eyebrow" data-r>History</div><h2 class="h2" data-r>연혁</h2></div>
     <div class="arrows" data-r><button class="pv" aria-label="이전"><svg viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 5h20M16 1l4 4-4 4"/></svg></button><button class="nx" aria-label="다음"><svg viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 5h20M16 1l4 4-4 4"/></svg></button></div>
   </div>
   <div class="track" id="track">
@@ -387,10 +388,10 @@ footer nav{flex-wrap:wrap}footer .wrap>div{min-width:0;max-width:100%}
 </section>
 
 <section class="space" id="space">
-  <div class="ph"><img src="../assets/img/lobby.webp" alt="강운공업 본사 로비" data-par></div>
+  <div class="ph"><video autoplay muted loop playsinline preload="auto" poster="../assets/img/lobby.webp" src="../assets/video/lobby.mp4" data-par aria-label="강운공업 본사 로비"></video></div>
   <div class="cap"><div class="wrap">
-    <div><div class="eyebrow" data-r>Workplace</div><h2 data-r>일하는 사람을 먼저 생각한 공장</h2></div>
-    <div class="aw" data-r><b>2022 인천광역시 건축상 우수상</b>인천에서 가장 아름다운 공장 어워드</div>
+    <div><div class="eyebrow" data-r>Workplace</div><h2 data-r>인천에서 가장 아름다운 공장</h2></div>
+    <div class="aw" data-r><b>2022 인천광역시 건축상 우수상</b>2022. 11 수상</div>
   </div></div>
 </section>
 <section class="gal">
@@ -440,7 +441,7 @@ footer nav{flex-wrap:wrap}footer .wrap>div{min-width:0;max-width:100%}
 <section class="ct" id="contact">
   <div class="bgi"></div>
   <div class="wrap">
-    <div><div class="eyebrow" data-r>Contact</div><h2 data-r>필요한 설비가 있으시면<br>편하게 문의해 주십시오</h2>
+    <div><div class="eyebrow" data-r>Contact</div><h2 data-r>고객이 만족할 때까지<br>최선을 다합니다</h2>
       <a class="btn fill" href="#" data-r>문의하기 <svg viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 5h20M16 1l4 4-4 4"/></svg></a></div>
     <dl data-r>
       <div><dt>TEL</dt><dd class="tel">032-820-5000</dd></div>
