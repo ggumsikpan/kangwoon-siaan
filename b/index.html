@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>강운공업주식회사 | 홈페이지 시안 B</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preload" as="image" href="../assets/img/hq-dusk.webp">
+<style>
+:root{
+  --bg:#080808; --bg2:#101010; --bg3:#171717; --tx:#f1f1f0; --dim:#9c9c9a; --line:rgba(255,255,255,.13); --line2:rgba(255,255,255,.07);
+  --ac:#19a4ee; --ac2:#0089d0;
+  --sans:"Pretendard Variable",Pretendard,-apple-system,"Malgun Gothic",sans-serif;
+  --disp:"Archivo","Pretendard Variable",sans-serif; --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --pad:clamp(20px,3.4vw,56px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--bg);color:var(--tx);font-size:18px;line-height:1.7;letter-spacing:-.012em;word-break:keep-all;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.mono{font-family:var(--mono);font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+.mono b{color:var(--ac);font-weight:500}
+.x{padding:0 var(--pad)}
+h1,h2,h3{font-weight:800;letter-spacing:-.045em;line-height:1.12}
+.en{font-family:var(--disp);font-stretch:125%;font-weight:800;text-transform:uppercase;letter-spacing:-.01em}
+.arrow{width:26px;height:12px;flex:none}
+
+/* header */
+.hd{position:fixed;inset:0 0 auto 0;z-index:50;height:76px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 var(--pad);border-bottom:1px solid transparent;transition:background .3s,border-color .3s}
+.hd.solid{background:rgba(8,8,8,.93);border-color:var(--line)}
+.hd .logo img{height:23px}
+.gnb{display:flex;list-style:none;gap:clamp(18px,2.6vw,44px)}
+.gnb a{font-size:17px;font-weight:500;display:flex;gap:9px;align-items:baseline;opacity:.86;transition:opacity .2s,color .2s}
+.gnb a i{font-family:var(--mono);font-style:normal;font-size:11px;color:var(--ac)}
+.gnb a:hover{opacity:1;color:var(--ac)}
+.hd .rt{justify-self:end;display:flex;gap:26px;align-items:center}
+.hd .lang{font-family:var(--mono);font-size:13px;letter-spacing:.08em;color:var(--dim)}
+.hd .lang b{color:var(--tx);font-weight:500}
+.cta{display:inline-flex;align-items:center;gap:14px;height:46px;padding:0 20px;background:var(--tx);color:#080808;font-weight:700;font-size:16px;transition:background .25s,color .25s}
+.cta:hover{background:var(--ac);color:#fff}
+.cta svg{transition:transform .25s}.cta:hover svg{transform:translateX(5px)}
+
+/* hero */
+.hero{position:relative;height:100vh;min-height:740px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}
+.hero .ph{position:absolute;inset:0;background:url(../assets/img/hq-dusk.webp) 70% 42%/cover;filter:grayscale(1) contrast(1.12) brightness(.78);transform:scale(1.04)}
+.hero .tint{position:absolute;inset:0;background:linear-gradient(100deg,#080808 6%,rgba(8,8,8,.8) 38%,rgba(8,8,8,.25) 70%,rgba(8,8,8,.5) 100%),linear-gradient(0deg,#080808 0%,rgba(8,8,8,0) 46%)}
+
+.hero .body{position:relative;z-index:2;padding:0 var(--pad) 54px;display:grid;grid-template-columns:1fr auto;gap:60px;align-items:end}
+.hero .kicker{display:flex;gap:18px;align-items:center;margin-bottom:30px}
+.hero .kicker::before{content:"";width:9px;height:9px;background:var(--ac)}
+.hero h1{font-size:clamp(46px,7vw,118px);line-height:1.08}
+.hero h1 .l{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .l span{display:block}
+.hero .lead{margin-top:30px;font-size:clamp(18px,1.45vw,22px);color:#c8d0d9;max-width:640px;line-height:1.75}
+.hero .act{display:flex;gap:12px;margin-top:40px}
+.btn{display:inline-flex;align-items:center;gap:16px;height:62px;padding:0 30px;font-size:18px;font-weight:700;border:1px solid var(--line);transition:background .25s,color .25s,border-color .25s}
+.btn.p{background:var(--ac2);border-color:var(--ac2);color:#fff}.btn.p:hover{background:#fff;color:#080808;border-color:#fff}
+.btn:hover{border-color:#fff}
+.btn svg{transition:transform .25s}.btn:hover svg{transform:translateX(6px)}
+.spec{width:min(380px,30vw);border-top:1px solid var(--line)}
+.spec div{display:grid;grid-template-columns:96px 1fr;gap:16px;padding:15px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.spec dt{font-family:var(--mono);font-size:13px;letter-spacing:.1em;color:var(--dim)}
+.spec dd{font-size:17px;font-weight:600}
+.spec dd small{display:block;font-weight:400;color:var(--dim);font-size:14px}
+.mq{position:relative;z-index:2;border-top:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:17px 0}
+.mq div{display:flex;justify-content:space-between;padding:0 var(--pad);font-family:var(--disp);font-stretch:125%;font-weight:700;font-size:15px;letter-spacing:.14em;color:#c8d0d9}
+.mq span:nth-child(n+8){display:none}
+
+/* manifesto */
+.mf{padding:clamp(110px,13vw,220px) var(--pad);display:grid;grid-template-columns:minmax(160px,1fr) minmax(0,4fr);gap:40px;border-bottom:1px solid var(--line)}
+.mf p{font-size:clamp(28px,3.5vw,58px);font-weight:700;line-height:1.42;letter-spacing:-.04em;max-width:1180px}
+.mf p span{opacity:.18;transition:opacity .25s linear}
+.mf p span.on{opacity:1}
+.mf .by{margin-top:44px;display:flex;gap:16px;align-items:center;color:var(--dim);font-size:16px}
+.mf .by::before{content:"";width:40px;height:1px;background:var(--dim)}
+
+/* business horizontal */
+.hs{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hs-head{display:flex;justify-content:space-between;align-items:center;height:76px;padding:0 var(--pad);border-bottom:1px solid var(--line)}
+.hs-head .prog{display:flex;align-items:center;gap:16px}
+.hs-head .prog i{display:block;width:180px;height:2px;background:var(--line);position:relative}
+.hs-head .prog i b{position:absolute;left:0;top:0;bottom:0;width:25%;background:var(--ac)}
+.hs-track{display:flex;width:max-content}
+.sl{width:100vw;height:calc(100vh - 152px);min-height:560px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border-right:1px solid var(--line)}
+.sl .tx{padding:clamp(30px,4vw,70px) var(--pad);display:flex;flex-direction:column;justify-content:space-between;border-right:1px solid var(--line)}
+.sl .no{font-family:var(--disp);font-stretch:125%;font-weight:800;font-size:clamp(90px,11vw,190px);line-height:.85;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.34)}
+.sl .ent{margin:26px 0 10px;color:var(--ac);font-size:14px;letter-spacing:.16em}
+.sl h3{font-size:clamp(34px,3.6vw,60px)}
+.sl p{color:#c2cad3;margin:22px 0 28px;max-width:520px}
+.sl ul{list-style:none;border-top:1px solid var(--line)}
+.sl li{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-bottom:1px solid var(--line);font-size:17px;font-weight:600}
+.sl li span{font-family:var(--mono);font-size:13px;color:var(--dim);font-weight:400;letter-spacing:.06em;text-align:right;align-self:center}
+.sl .im{position:relative;overflow:hidden;background:var(--bg2)}
+.sl .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.8) contrast(1.05)}
+.sl .im::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,8,11,.5),transparent 40%),linear-gradient(0deg,rgba(6,8,11,.55),transparent 40%)}
+.sl .im .cap{position:absolute;left:28px;bottom:24px;z-index:2}
+.sl .im .mk{position:absolute;z-index:2;width:22px;height:22px;border:1px solid rgba(255,255,255,.7)}
+.sl .im .mk.a{top:22px;left:22px;border-right:0;border-bottom:0}.sl .im .mk.b{top:22px;right:22px;border-left:0;border-bottom:0}
+.sl .im .mk.c{bottom:22px;right:22px;border-left:0;border-top:0}
+
+/* lineup */
+.lu{padding:clamp(100px,10vw,170px) var(--pad);position:relative;border-bottom:1px solid var(--line)}
+.sec-h{display:grid;grid-template-columns:minmax(160px,1fr) minmax(0,4fr);gap:40px;margin-bottom:70px}
+.sec-h h2{font-size:clamp(36px,4.6vw,76px)}
+.sec-h h2 small{display:block;font-size:19px;font-weight:400;color:var(--dim);letter-spacing:-.01em;margin-top:22px;line-height:1.7;max-width:640px}
+.rows{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,2.5fr);margin-left:calc((100% - 40px)/5 + 40px);gap:40px;align-items:center;padding:30px 0;border-bottom:1px solid var(--line);position:relative;transition:padding .35s,background .35s}
+.row .n{font-family:var(--mono);font-size:13px;color:var(--dim);letter-spacing:.08em}
+.row h3{font-family:var(--disp);font-stretch:125%;text-transform:uppercase;font-size:clamp(24px,2.5vw,42px);letter-spacing:-.01em;transition:color .3s}
+.row h3.k{font-family:var(--sans);font-stretch:normal;letter-spacing:-.045em}
+.row p{color:var(--dim);font-size:17px;line-height:1.7;transition:color .3s}
+.row:hover{padding-left:18px;background:linear-gradient(90deg,rgba(25,164,238,.09),transparent 60%)}
+.row:hover h3{color:var(--ac)}.row:hover p{color:var(--tx)}
+.peek{position:fixed;left:0;top:0;z-index:40;width:400px;height:260px;pointer-events:none;overflow:hidden;opacity:0;transform:translate(-50%,-50%) scale(.86);transition:opacity .25s,transform .35s cubic-bezier(.2,.7,.1,1);border:1px solid rgba(255,255,255,.3)}
+.peek.on{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.peek img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .3s}
+.peek img.on{opacity:1}
+
+/* numbers */
+.nm{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.nm div{padding:clamp(36px,4vw,64px) var(--pad) clamp(40px,4.4vw,70px);border-right:1px solid var(--line);position:relative}
+.nm div:last-child{border-right:0}
+.nm b{display:block;font-family:var(--disp);font-stretch:125%;font-weight:800;font-size:clamp(56px,6.4vw,112px);line-height:1;margin:34px 0 26px;letter-spacing:-.03em}
+.nm b sup{font-family:var(--sans);font-size:.3em;font-weight:700;vertical-align:top;margin-left:6px;color:var(--ac);letter-spacing:-.02em}
+.nm strong{display:block;font-size:20px}
+.nm span{color:var(--dim);font-size:16px}
+
+/* finex */
+.fx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-bottom:1px solid var(--line)}
+.fx .pic{background:#e9e9ec;position:relative;min-height:680px;overflow:hidden}
+.fx .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fx .pic .mono{position:absolute;left:28px;top:26px;color:#4a525c}
+.fx .tx{padding:clamp(60px,6.5vw,120px) var(--pad)}
+.fx h2{font-size:clamp(36px,4.2vw,68px);margin:26px 0 28px}
+.fx p{color:#c2cad3;max-width:580px}
+.fx .kv{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);margin-top:46px}
+.fx .kv div{padding:26px 22px 28px 0;border-bottom:1px solid var(--line)}
+.fx .kv div:nth-child(odd){border-right:1px solid var(--line)}.fx .kv div:nth-child(even){padding-left:26px}
+.fx .kv b{display:block;font-family:var(--disp);font-stretch:125%;font-weight:800;font-size:36px;line-height:1.1;margin:10px 0 8px}
+.fx .kv b.k{font-family:var(--sans);font-stretch:normal;letter-spacing:-.04em;font-size:32px}
+.fx .kv span{color:var(--dim);font-size:16px;line-height:1.55;display:block}
+.fx .types{display:flex;flex-wrap:wrap;gap:8px;margin:38px 0 44px}
+.fx .types span{border:1px solid var(--line);padding:9px 16px;font-size:16px}
+
+/* log */
+.lg{padding:clamp(100px,10vw,170px) var(--pad);border-bottom:1px solid var(--line)}
+.lg table{width:100%;border-collapse:collapse}
+.lg tr{border-bottom:1px solid var(--line);transition:background .25s}
+.lg tr:first-child{border-top:1px solid var(--line)}
+.lg tr:hover{background:var(--bg2)}
+.lg td{padding:21px 0;vertical-align:baseline}
+.lg td.y{width:20%;font-family:var(--disp);font-stretch:125%;font-weight:800;font-size:30px;letter-spacing:-.01em}
+.lg td.t{font-size:20px;font-weight:600}
+.lg td.d{width:34%;color:var(--dim);font-size:16px;text-align:right}
+.lg tr.hl td.y{color:var(--ac)}
+
+/* hq */
+.hq{position:relative;height:min(92vh,820px);overflow:hidden;border-bottom:1px solid var(--line)}
+.hq img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;object-position:50% 92%}
+.hq::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,8,11,.94),rgba(6,8,11,.05) 58%)}
+.hq .in{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:0 var(--pad) 56px;display:flex;justify-content:space-between;align-items:flex-end;gap:40px}
+.hq h2{font-size:clamp(34px,4.4vw,72px);margin-top:20px}
+.hq ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;max-width:520px;justify-content:flex-end}
+.hq li{border:1px solid rgba(255,255,255,.4);padding:8px 16px;font-size:16px;background:rgba(6,8,11,.4)}
+
+/* contact */
+.ct{padding:clamp(90px,9vw,150px) var(--pad) 60px}
+.ct .big{font-family:var(--disp);font-stretch:125%;font-weight:800;font-size:clamp(26px,8.4vw,170px);line-height:.92;white-space:nowrap;letter-spacing:-.03em;display:block;transition:color .3s}
+.ct .big:hover{color:var(--ac)}
+.ct .g{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;margin-top:70px;padding-top:34px;border-top:1px solid var(--line)}
+.ct .g h2{font-size:clamp(26px,2.4vw,38px);line-height:1.35}
+.ct .g dt{margin-bottom:12px}
+.ct .g dd{font-size:19px;font-weight:600;line-height:1.55}
+footer{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;padding:26px var(--pad) 34px;border-top:1px solid var(--line);color:var(--dim);font-size:14px}
+footer nav{display:flex;gap:22px}
+
+.tag{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:60;background:#fff;color:#111;font-size:13px;padding:14px 8px;display:flex;gap:10px;align-items:center;writing-mode:vertical-rl}
+.tag b{color:var(--ac2)}.tag a{text-decoration:underline;text-underline-offset:3px}
+
+.js [data-r]{opacity:0;transform:translateY(30px)}
+.nojs .hs{overflow-x:auto}
+@media (max-width:1024px){
+  .gnb,.spec{display:none}.hd{grid-template-columns:1fr auto}
+  .hero .body{grid-template-columns:1fr}
+  .mf,.sec-h{grid-template-columns:1fr}
+  .hs{overflow:visible}.hs-track{flex-direction:column;width:auto}
+  .sl{width:auto;height:auto;grid-template-columns:1fr}.sl .im{min-height:300px;order:-1}.sl .tx{border-right:0;gap:30px}
+  .row{grid-template-columns:1fr;gap:8px;margin-left:0}
+  .nm{grid-template-columns:1fr 1fr}.nm div:nth-child(2){border-right:0}.nm div{border-bottom:1px solid var(--line)}
+  .fx{grid-template-columns:1fr}.fx .pic{min-height:380px}
+  .lg td.d{display:none}.lg td.y{width:32%}
+  .hq .in{flex-direction:column;align-items:flex-start}.hq ul{justify-content:flex-start}
+  .ct .g{grid-template-columns:1fr 1fr}
+  .peek{display:none}
+}
+
+.btn,.cta{white-space:nowrap}
+@media (max-width:640px){body{font-size:17px}.hd .lang,.mq{display:none}.hd .logo img{height:20px}.btn{height:54px;padding:0 20px;font-size:16px}.hero h1{font-size:40px}.hero .kicker{flex-wrap:wrap;gap:6px 14px}.hero .act{flex-wrap:wrap}.hero .body{padding-bottom:40px}.sl .no{font-size:84px}.fx .kv{grid-template-columns:1fr}.fx .kv div{border-right:0!important;padding-left:0!important}.ct .g{grid-template-columns:1fr}.lg td.t{font-size:17px}.lg td.y{font-size:22px}}
+footer nav{flex-wrap:wrap}footer .wrap>div{min-width:0;max-width:100%}
+</style>
+</head>
+<body class="nojs">
+
+<header class="hd" id="hd">
+  <a class="logo" href="#top" aria-label="강운공업주식회사"><img src="../assets/img/logo-white.png" alt="강운공업주식회사"></a>
+  <ul class="gnb">
+    <li><a href="#about">회사소개</a></li>
+    <li><a href="#business">사업영역</a></li>
+    <li><a href="#lineup">방산 설비</a></li>
+    <li><a href="#finex">파인엑스</a></li>
+    <li><a href="#history">연혁</a></li>
+    <li><a href="#hq">채용</a></li>
+  </ul>
+  <div class="rt"><span class="lang"><b>KOR</b> / ENG</span><a class="cta" href="#contact">문의하기 <svg class="arrow" viewBox="0 0 26 12" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M0 6h24M19 1l5 5-5 5"/></svg></a></div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="ph"></div><div class="tint"></div>
+  <div class="body">
+    <div>
+      <div class="kicker mono" data-h>Kangwoon Industrial Co., Ltd. <b>/ Since 1979</b></div>
+      <h1><span class="l"><span>제조부터 창정비,</span></span><span class="l"><span>비군사화까지.</span></span></h1>
+      <p class="lead" data-h>로켓과 탄약 제조설비의 전 공정을 설계하고 제작합니다.<br>방산 자동화 설비 전문기업, 강운공업.</p>
+      <div class="act" data-h>
+        <a class="btn p" href="#business">사업영역 보기 <svg class="arrow" viewBox="0 0 26 12" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M0 6h24M19 1l5 5-5 5"/></svg></a>
+        <a class="btn" href="#lineup">방산 설비 라인업</a>
+      </div>
+    </div>
+    <dl class="spec" data-h>
+      <div><dt>EST.</dt><dd>1979. 03<small>강운기공사 설립</small></dd></div>
+      <div><dt>HQ</dt><dd>인천 주안<small>미추홀구 주염로73번길 17</small></dd></div>
+      <div><dt>FIELD</dt><dd>방산, 공장 자동화, 자동 소화</dd></div>
+      <div><dt>PARTNER</dt><dd>협력회사 평가 S등급<small>2026 한화에어로스페이스</small></dd></div>
+    </dl>
+  </div>
+  <div class="mq"><div>
+    <span>ROCKET</span><span>ROCKET POD</span><span>SHELL</span><span>HAND GRENADE</span><span>40MM BOMBLET</span><span>DEPOT MAINTENANCE</span><span>DEMILITARIZATION</span>
+  </div></div>
+</section>
+
+<section class="mf" id="about">
+  <div class="mono"><b>01</b> — About</div>
+  <div>
+    <p id="mf">1979년 3월 출범. 반세기 동안 공장자동화 설비 전문기업의 길을 걸었습니다. 특히 군사 무기 분야의 생산 자동화에 무수한 경험과 기술을 보유하고 있습니다. 이제 그 기술로 국민의 안전을 지킵니다.</p>
+    <div class="by">대표이사 김춘식, CEO 인사말 중에서</div>
+  </div>
+</section>
+
+<section class="hs" id="business">
+  <div class="hs-head"><div class="mono"><b>02</b> — Business</div><div class="prog mono"><span id="pn">01</span><i><b id="pb"></b></i><span>04</span></div></div>
+  <div class="hs-track" id="hst">
+    <article class="sl">
+      <div class="tx"><div class="no">01</div><div><div class="ent mono" style="color:var(--ac)">Defence</div><h3>방산</h3><p>40여 년간의 방산 설비 설계·제작 노하우를 바탕으로 로켓, 탄약의 제조부터 창정비, 비군사화까지 전 공정 설비를 공급합니다.</p>
+        <ul><li>탄두, 추진기관 제조 설비<span>ROCKET</span></li><li>발사관, 발사대 조립 설비<span>ROCKET POD</span></li><li>탄약 공급 시험 설비<span>창정비</span></li></ul></div></div>
+      <div class="im"><img src="../assets/img/def-hero.webp" alt="" style="object-position:62% 50%"><i class="mk a"></i><i class="mk b"></i><i class="mk c"></i><div class="cap mono">KW—01 / Defence</div></div>
+    </article>
+    <article class="sl">
+      <div class="tx"><div class="no">02</div><div><div class="ent mono" style="color:var(--ac)">Factory Automation System</div><h3>공장 자동화 설비</h3><p>1979년부터 시작된 공장자동화 분야의 노하우. 설계, 제작, 설치, 양산에 이르기까지 고객이 만족할 때까지 최선을 다합니다.</p>
+        <ul><li>전기식 뇌관 자동화 설비<span>산업용 화학</span></li><li>광케이블 제조 설비, 시험 장비<span>CABLE</span></li><li>자동차 부품 조립 설비<span>AUTOMOTIVE</span></li></ul></div></div>
+      <div class="im"><img src="../assets/img/fac-1.webp" alt=""><i class="mk a"></i><i class="mk b"></i><i class="mk c"></i><div class="cap mono">KW—02 / Factory Automation</div></div>
+    </article>
+    <article class="sl">
+      <div class="tx"><div class="no">03</div><div><div class="ent mono" style="color:var(--ac)">Automatic Fire Extinguishing System</div><h3>자동 소화시스템</h3><p>(주)한화의 방위산업 및 우주항공 분야 첨단기술을 기반으로 국내 최초 고체에어로졸 자동소화시스템을 개발했습니다. 소화약제 국산화로 관련 산업을 선도합니다.</p>
+        <ul><li>단독형, 연동형, 전기식<span>자동 소화기</span></li><li>휴대용 투척식 소화기<span>국내 최초</span></li><li>선박용 무인기관실 자동소화장치<span>MARINE</span></li></ul></div></div>
+      <div class="im"><img src="../assets/img/fire-hero.webp" alt="" style="object-position:80% 50%"><i class="mk a"></i><i class="mk b"></i><i class="mk c"></i><div class="cap mono">KW—03 / Fire Extinguishing</div></div>
+    </article>
+    <article class="sl">
+      <div class="tx"><div class="no">04</div><div><div class="ent mono" style="color:var(--ac)">Research &amp; Development</div><h3>R&amp;D</h3><p>국내 최초로 고체에어로졸 소화약제를 독자 개발한 연구진이 이차전지·ESS를 포함한 다양한 분야로 적용범위를 넓히고 있습니다.</p>
+        <ul><li>이차전지 및 ESS 화재<span>소화약제, 시스템</span></li><li>센서 및 제어시스템<span>AI 기반</span></li><li>디지털 트윈<span>화재 예측</span></li></ul></div></div>
+      <div class="im"><img src="../assets/img/rd-1.webp" alt=""><i class="mk a"></i><i class="mk b"></i><i class="mk c"></i><div class="cap mono">KW—04 / R&amp;D</div></div>
+    </article>
+  </div>
+</section>
+
+<section class="lu" id="lineup">
+  <div class="sec-h"><div class="mono" data-r><b>03</b> — Defence Line-up</div><h2 data-r>전체 공정을 아우르는<br>방산 제조 설비<small>로켓이나 탄약 등의 제조설비는 물론 창정비와 비군사화까지. 항목에 마우스를 올리면 해당 분야를 볼 수 있습니다.</small></h2></div>
+  <div class="rows" id="rows">
+    <a class="row" href="#" data-i="1" data-r><h3>Rocket</h3><p>탄두와 추진기관 제조, 탄두+추진기관 자동 결합, 로켓 장입 장비</p></a>
+    <a class="row" href="#" data-i="2" data-r><h3>Rocket Pod</h3><p>발사관 제조 설비, 발사대 조립 설비, 발사관 외경 연마 장비</p></a>
+    <a class="row" href="#" data-i="3" data-r><h3>Shell</h3><p>점화기 조립장비, 모듈러 추진제 조립과 절단 장비, 소진탄피와 탄통 제조 설비</p></a>
+    <a class="row" href="#" data-i="4" data-r><h3>Hand Grenade</h3><p>수류탄 자동 조립기, 자동 검사 장치, 자동 포장기</p></a>
+    <a class="row" href="#" data-i="5" data-r><h3>40mm Bomblet</h3><p>고폭약 자동 계량 로딩 시스템, 자동 신관 조립 장비, 자동 로트 마킹 장비</p></a>
+    <a class="row" href="#" data-i="6" data-r><h3 class="k">창정비</h3><p>탄약과 장약 공급 시험 설비, 궤도 링크 분리와 조립 장비</p></a>
+    <a class="row" href="#" data-i="7" data-r><h3 class="k">비군사화</h3><p>폐탄 해체, 분해, 소각 등 비무장화 자동 설비</p></a>
+  </div>
+</section>
+
+<section class="nm">
+  <div data-r><span class="mono">Since 1979</span><b>47<sup>년</sup></b><strong>1979년 강운기공사 설립</strong><span>서울 문래동에서 인천 주안까지</span></div>
+  <div data-r><span class="mono">Hanwha Best Partner</span><b>4<sup>회</sup></b><strong>(주)한화 최우수 기업 선정</strong><span>2012, 2013, 2021, 2022</span></div>
+  <div data-r><span class="mono">Partner Evaluation 2026</span><b>S<sup>등급</sup></b><strong>협력회사 정기평가 최우수</strong><span>한화에어로스페이스</span></div>
+  <div data-r><span class="mono">Defence Line-up</span><b>7<sup>개 분야</sup></b><strong>방산 제조 설비 라인업</strong><span>로켓부터 창정비, 비군사화까지</span></div>
+</section>
+
+<section class="fx" id="finex">
+  <div class="pic"><img src="../assets/img/finex-8.webp" alt="FineX 고체에어로졸 자동소화장치"><span class="mono">FineX / Solid Aerosol</span></div>
+  <div class="tx">
+    <div class="mono" data-r><b>04</b> — FineX</div>
+    <h2 data-r>우주선을 위해 개발된<br>소화 기술</h2>
+    <p data-r>고체에어로졸 소화기는 작고 강력하며 인체에 무해합니다. 강운공업은 (주)한화의 FineX 사업부문을 인수해 국내 최초의 고체에어로졸 자동소화시스템을 이어가고 있습니다.</p>
+    <div class="kv" data-r>
+      <div><span class="mono">Ozone Depletion</span><b>ZERO</b><span>오존층 파괴지수 zero</span></div>
+      <div><span class="mono">Power Supply</span><b class="k">전원 불필요</b><span>감지부터 진압까지 독자 작동 (단독형)</span></div>
+      <div><span class="mono">Ministry of National Defense</span><b>2020</b><span>국방부 우수상용품 선정</span></div>
+      <div><span class="mono">First in Korea</span><b class="k">국내 최초</b><span>고체에어로졸 투척식 소화기 개발</span></div>
+    </div>
+    <div class="types" data-r><span>단독형</span><span>연동형</span><span>전기식</span><span>휴대용 투척식</span><span>선박용 무인기관실</span></div>
+    <a class="btn" href="#" data-r>제품 스펙 보기 <svg class="arrow" viewBox="0 0 26 12" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M0 6h24M19 1l5 5-5 5"/></svg></a>
+  </div>
+</section>
+
+<section class="lg" id="history">
+  <div class="sec-h"><div class="mono" data-r><b>05</b> — History</div><h2 data-r>1979 — 2026</h2></div>
+  <table>
+    <tr data-r><td class="y">1979</td><td class="t">강운기공사 설립</td><td class="d">서울특별시 문래동</td></tr>
+    <tr data-r><td class="y">1992</td><td class="t">국방부 조달본부 업체 등록</td><td class="d">병무청 병역특례업체 지정</td></tr>
+    <tr data-r><td class="y">2000</td><td class="t">ISO 9001 획득</td><td class="d">공장자동화, 철도장비</td></tr>
+    <tr data-r><td class="y">2010</td><td class="t">기업부설연구소 인정</td><td class="d"></td></tr>
+    <tr data-r><td class="y">2012</td><td class="t">방위사업청장 표창</td><td class="d">대-중소기업 상생협력</td></tr>
+    <tr data-r class="hl"><td class="y">2014</td><td class="t">(주)한화 고체에어로졸 소화기 FineX 사업부문 인수</td><td class="d">(주)강운파인엑스 법인 설립</td></tr>
+    <tr data-r><td class="y">2020</td><td class="t">국방부 우수상용품 선정</td><td class="d">고체에어로졸 소화기</td></tr>
+    <tr data-r><td class="y">2022</td><td class="t">인천광역시 건축상 우수상</td><td class="d">인천에서 가장 아름다운 공장 어워드</td></tr>
+    <tr data-r><td class="y">2023</td><td class="t">인천광역시 항공선도기업 선정</td><td class="d">인천지방 조달청장상 수상</td></tr>
+    <tr data-r class="hl"><td class="y">2026</td><td class="t">협력회사 정기평가 S등급</td><td class="d">한화에어로스페이스</td></tr>
+  </table>
+</section>
+
+<section class="hq" id="hq">
+  <img src="../assets/img/lobby.webp" alt="강운공업 본사 로비" data-par>
+  <div class="in">
+    <div><div class="mono" data-r><b>06</b> — Workplace / 2022 인천광역시 건축상 우수상</div><h2 data-r>인천에서 가장<br>아름다운 공장</h2></div>
+    <ul data-r><li>카페테리아</li><li>헬스장</li><li>스크린골프장</li><li>레크레이션룸</li><li>노래방/연주실</li><li>성과공유제도</li><li>학자금 지원</li></ul>
+  </div>
+</section>
+
+<section class="ct" id="contact">
+  <div class="mono" style="margin-bottom:26px"><b>07</b> — Contact</div>
+  <a class="big" href="tel:0328205000">032—820—5000</a>
+  <div class="g">
+    <h2>필요한 설비를<br>말씀해 주십시오.</h2>
+    <dl><dt class="mono">Address</dt><dd>인천광역시 미추홀구<br>주염로73번길 17 (주안동)</dd></dl>
+    <dl><dt class="mono">Mail / Fax</dt><dd>kwic@kangwoon.co.kr<br>032-820-5001</dd></dl>
+    <dl><dt class="mono">Inquiry</dt><dd><a class="cta" href="#">문의하기 <svg class="arrow" viewBox="0 0 26 12" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M0 6h24M19 1l5 5-5 5"/></svg></a></dd></dl>
+  </div>
+</section>
+</main>
+<footer><span>COPYRIGHT © KangWoon. All Rights Reserved.　강운공업(주)　관련사 강운FINEX</span><nav><a href="#">개인정보처리방침</a><a href="#">저작권정책</a><a href="#">이메일주소무단수집거부</a></nav></footer>
+
+<div class="peek" id="peek"><img src="../assets/img/def-1.webp" alt="" data-i="1"><img src="../assets/img/def-2.webp" alt="" data-i="2"><img src="../assets/img/def-3.webp" alt="" data-i="3"><img src="../assets/img/def-4.webp" alt="" data-i="4"><img src="../assets/img/def-5.webp" alt="" data-i="5"><img src="../assets/img/def-6.webp" alt="" data-i="6"><img src="../assets/img/def-7.webp" alt="" data-i="7"></div>
+<div class="tag"><b>시안 B</b> 테크형 <a href="../">다른 시안 보기</a></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+(function(){
+  var hd=document.getElementById('hd');
+  function onScroll(){hd.classList.toggle('solid',window.scrollY>40)}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // hover peek
+  var peek=document.getElementById('peek'),px=0,py=0,tx=0,ty=0,raf;
+  function loop(){px+=(tx-px)*.16;py+=(ty-py)*.16;peek.style.left=px+'px';peek.style.top=py+'px';raf=requestAnimationFrame(loop)}
+  [].forEach.call(document.querySelectorAll('.row'),function(r){
+    r.addEventListener('mouseenter',function(e){tx=px=e.clientX+230;ty=py=e.clientY;peek.classList.add('on');[].forEach.call(peek.children,function(im){im.classList.toggle('on',im.dataset.i===r.dataset.i)});cancelAnimationFrame(raf);loop()});
+    r.addEventListener('mousemove',function(e){tx=Math.min(e.clientX+230,window.innerWidth-220);ty=e.clientY});
+    r.addEventListener('mouseleave',function(){peek.classList.remove('on')});
+    r.addEventListener('click',function(e){e.preventDefault()});
+  });
+
+  // manifesto words
+  var mf=document.getElementById('mf'),words=mf.textContent.split(' ');
+  mf.innerHTML=words.map(function(w){return '<span>'+w+'</span>'}).join(' ');
+  var spans=mf.querySelectorAll('span');
+
+  if(/[?&]shot/.test(location.search)){var tg=document.querySelector('.tag');if(tg)tg.style.display='none';[].forEach.call(document.querySelectorAll('#mf span'),function(s){s.classList.add('on')});return}
+  if(!window.gsap||!window.ScrollTrigger){[].forEach.call(spans,function(s){s.classList.add('on')});return}
+  gsap.registerPlugin(ScrollTrigger);
+  document.body.classList.remove('nojs');
+  var reduce=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  if(window.Lenis&&!reduce){var lenis=new Lenis({duration:1.1});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(function(t){lenis.raf(t*1000)});gsap.ticker.lagSmoothing(0);
+    document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var id=a.getAttribute('href');if(id.length>1&&document.querySelector(id)){e.preventDefault();lenis.scrollTo(id,{offset:-76})}else if(id==='#'){e.preventDefault()}})})}
+
+  ScrollTrigger.create({trigger:mf,start:'top 78%',end:'bottom 42%',scrub:true,onUpdate:function(s){var n=Math.round(s.progress*spans.length);for(var i=0;i<spans.length;i++)spans[i].classList.toggle('on',i<n)}});
+
+  var mm=gsap.matchMedia();
+  mm.add('(min-width:1025px)',function(){
+    var track=document.getElementById('hst'),pn=document.getElementById('pn'),pb=document.getElementById('pb');
+    var tw=gsap.to(track,{x:function(){return -(track.scrollWidth-window.innerWidth)},ease:'none',
+      scrollTrigger:{trigger:'#business',start:'top top+=76',end:function(){return '+='+(track.scrollWidth-window.innerWidth)},pin:true,scrub:.6,invalidateOnRefresh:true,anticipatePin:1,
+        onUpdate:function(s){var i=Math.min(3,Math.round(s.progress*3));pn.textContent='0'+(i+1);pb.style.width=(25+s.progress*75)+'%'}}});
+    gsap.utils.toArray('.sl .im img').forEach(function(img,i){if(i===0)return;gsap.fromTo(img,{scale:1.25},{scale:1,ease:'none',scrollTrigger:{trigger:img.closest('.sl'),containerAnimation:tw,start:'left right',end:'left left',scrub:true}})});
+  });
+
+  if(reduce){[].forEach.call(spans,function(s){s.classList.add('on')});return}
+  document.documentElement.classList.add('js');
+  gsap.from('.hero h1 .l span',{yPercent:112,duration:1.2,ease:'power4.out',stagger:.13,delay:.2});
+  gsap.from('.hero [data-h]',{opacity:0,y:24,duration:.9,ease:'power3.out',stagger:.12,delay:.45});
+  gsap.fromTo('.hero .ph',{scale:1.16},{scale:1.04,duration:2.6,ease:'power2.out'});
+  ScrollTrigger.batch('[data-r]',{start:'top 90%',once:true,onEnter:function(els){gsap.to(els,{opacity:1,y:0,duration:.9,ease:'power3.out',stagger:.07,overwrite:true})}});
+  gsap.utils.toArray('[data-par]').forEach(function(img){gsap.fromTo(img,{yPercent:-6},{yPercent:6,ease:'none',scrollTrigger:{trigger:img.parentNode,start:'top bottom',end:'bottom top',scrub:true}})});
+})();
+</script>
+</body>
+</html>

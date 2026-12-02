@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>강운공업주식회사 | 홈페이지 시안 C</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preload" as="image" href="../assets/img/hq-day.webp">
+<style>
+:root{
+  --ink:#0e1620; --sub:#55606c; --blue:#0089d0; --blue2:#006aa6; --navy:#0b2540; --bg:#fff; --soft:#f3f6f9; --line:#dfe4ea;
+  --sans:"Pretendard Variable",Pretendard,-apple-system,"Malgun Gothic",sans-serif; --en:"Montserrat","Pretendard Variable",sans-serif;
+  --w:1400px; --pad:clamp(20px,4vw,60px); --hh:92px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);color:var(--ink);background:var(--bg);font-size:19px;line-height:1.7;letter-spacing:-.015em;word-break:keep-all;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 var(--pad)}
+h1,h2,h3{font-weight:800;letter-spacing:-.04em;line-height:1.25}
+.lab{font-family:var(--en);font-weight:700;font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+.tt{font-size:clamp(34px,3.7vw,56px);margin-top:14px}
+.ar{width:24px;height:12px;flex:none}
+.go{display:inline-flex;align-items:center;gap:14px;font-weight:700;font-size:18px;color:var(--blue2)}
+.go svg{transition:transform .25s}.go:hover svg{transform:translateX(6px)}
+.sec{padding:clamp(90px,9vw,150px) 0}
+
+/* header + mega */
+.hd{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+.hd .in{max-width:1680px;margin:0 auto;padding:0 var(--pad);height:var(--hh);display:flex;align-items:center;justify-content:space-between}
+.hd .logo img{height:30px}
+.gnb{display:flex;list-style:none;height:100%}
+.gnb>li{height:100%;display:flex;align-items:center}
+.gnb>li>a{font-size:20px;font-weight:700;padding:0 clamp(16px,2.2vw,38px);height:100%;display:flex;align-items:center;position:relative}
+.gnb>li>a::after{content:"";position:absolute;left:clamp(16px,2.2vw,38px);right:clamp(16px,2.2vw,38px);bottom:-1px;height:3px;background:var(--blue);transform:scaleX(0);transition:transform .3s}
+.gnb>li:hover>a{color:var(--blue2)}.gnb>li:hover>a::after{transform:scaleX(1)}
+.hd .ut{display:flex;align-items:center;gap:22px;font-size:16px}
+.hd .ut .lg{font-family:var(--en);font-weight:600;letter-spacing:.06em;color:var(--sub)}.hd .ut .lg b{color:var(--ink)}
+.pill{display:inline-flex;align-items:center;gap:10px;height:50px;padding:0 24px;background:var(--blue);color:#fff;font-weight:700;font-size:17px;transition:background .25s}
+.pill:hover{background:var(--navy)}
+.mega{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 30px 40px -30px rgba(11,37,64,.25);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s,transform .25s,visibility .25s}
+.hd:has(.gnb:hover) .mega,.mega:hover{opacity:1;visibility:visible;transform:none}
+.mega .in2{max-width:1680px;margin:0 auto;padding:36px var(--pad) 44px;display:grid;grid-template-columns:1.3fr repeat(5,1fr);gap:30px}
+.mega .mt{font-size:26px;font-weight:800;line-height:1.4;letter-spacing:-.04em}
+.mega .mt small{display:block;font-size:16px;font-weight:400;color:var(--sub);margin-top:10px;letter-spacing:-.01em}
+.mega h4{font-size:17px;color:var(--blue2);padding-bottom:12px;border-bottom:2px solid var(--ink);margin-bottom:12px}
+.mega li{list-style:none}.mega li a{display:block;padding:7px 0;font-size:17px;color:#2b3542;transition:color .2s,padding .2s}
+.mega li a:hover{color:var(--blue2);padding-left:6px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr);height:calc(100vh - var(--hh));min-height:640px;max-height:900px}
+.hero .lt{display:flex;flex-direction:column;justify-content:center;padding:40px clamp(30px,4vw,70px) 40px max(var(--pad),calc((100vw - 1680px)/2 + var(--pad)));position:relative}
+.hero .copy{position:relative;min-height:330px}
+.hero .cp{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .6s,visibility .6s}
+.hero .cp.on{opacity:1;visibility:visible}
+.hero h1{font-size:clamp(40px,4.5vw,74px);line-height:1.22;margin:22px 0 24px}
+
+.hero .cp p{font-size:clamp(19px,1.5vw,23px);color:var(--sub)}
+.hero .bt{display:flex;gap:12px;margin-top:10px}
+.btn{display:inline-flex;align-items:center;gap:14px;height:64px;padding:0 34px;font-size:19px;font-weight:700;border:2px solid var(--ink);transition:background .25s,color .25s,border-color .25s}
+.btn.b{background:var(--blue);border-color:var(--blue);color:#fff}.btn.b:hover{background:var(--navy);border-color:var(--navy)}
+.btn:hover{background:var(--ink);color:#fff}
+.btn svg{transition:transform .25s}.btn:hover svg{transform:translateX(6px)}
+.hero .nav{display:flex;gap:10px;align-items:center;margin-top:56px}
+.hero .nav button{flex:1;max-width:150px;text-align:left;font-family:var(--en);font-weight:700;font-size:15px;color:#9aa5b1;padding-top:14px;border-top:3px solid var(--line);position:relative;transition:color .3s}
+.hero .nav button i{position:absolute;left:0;top:-3px;height:3px;width:0;background:var(--blue)}
+.hero .nav button.on{color:var(--ink)}
+.hero .nav button.on i{animation:fill 6s linear forwards}
+.hero.paused .nav button.on i{animation-play-state:paused}
+@keyframes fill{to{width:100%}}
+.hero .rt{position:relative;overflow:hidden;background:var(--soft)}
+.hero .sl{position:absolute;inset:0;clip-path:inset(0 0 0 100%);transition:clip-path 1.1s cubic-bezier(.7,0,.2,1);z-index:1}
+.hero .sl img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 7s ease-out}
+.hero .sl.on{clip-path:inset(0);z-index:2}.hero .sl.on img{transform:scale(1)}
+.hero .sl.was{clip-path:inset(0);z-index:1}
+.hero .since{position:absolute;right:0;bottom:0;z-index:3;background:#fff;padding:22px 34px 18px 30px;display:flex;align-items:baseline;gap:16px}
+.hero .since b{font-family:var(--en);font-weight:800;font-size:54px;line-height:1;color:var(--blue);letter-spacing:-.03em}
+.hero .since span{font-size:16px;color:var(--sub);line-height:1.4}
+
+/* quick */
+.quick{border-bottom:1px solid var(--line)}
+.quick .wrap{display:grid;grid-template-columns:repeat(4,1fr);max-width:1680px}
+.quick a{display:flex;align-items:center;gap:20px;padding:34px 30px;border-right:1px solid var(--line);font-size:21px;font-weight:700;transition:background .25s,color .25s}
+.quick a:first-child{border-left:1px solid var(--line)}
+.quick a small{display:block;font-size:16px;font-weight:400;color:var(--sub);transition:color .25s}
+.quick a .ic{width:54px;height:54px;border-radius:50%;background:var(--soft);display:grid;place-items:center;flex:none;transition:background .25s}
+.quick a .ic svg{width:26px;height:26px;stroke:var(--blue2);fill:none;stroke-width:1.7}
+.quick a .ar{margin-left:auto;opacity:.35}
+.quick a:hover{background:var(--blue);color:#fff}.quick a:hover small{color:rgba(255,255,255,.85)}.quick a:hover .ic{background:#fff}.quick a:hover .ar{opacity:1}
+
+/* business tabs */
+.bz .head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:60px}
+.bz .head p{max-width:460px;color:var(--sub)}
+.bz .g{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(30px,4vw,70px);align-items:stretch}
+.tabs{display:flex;flex-direction:column;border-top:2px solid var(--ink)}
+.tabs button{display:grid;grid-template-columns:1fr auto;align-items:center;text-align:left;padding:30px 6px;border-bottom:1px solid var(--line);font-size:clamp(22px,1.9vw,29px);font-weight:800;letter-spacing:-.04em;color:#9aa5b1;transition:color .3s,padding .3s,background .3s}
+.tabs button i{font-family:var(--en);font-style:normal;font-size:15px;font-weight:700;letter-spacing:.04em}
+.tabs button svg{opacity:0;transform:translateX(-10px);transition:opacity .3s,transform .3s}
+.tabs button:hover{color:var(--ink)}
+.tabs button.on{color:var(--blue2);padding-left:18px;background:linear-gradient(90deg,var(--soft),transparent)}
+.tabs button.on svg{opacity:1;transform:none}
+.panes{position:relative;min-height:600px}
+.pane{position:absolute;inset:0;display:grid;grid-template-rows:1fr auto;opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s}
+.pane.on{opacity:1;visibility:visible}
+.pane .im{overflow:hidden;position:relative;min-height:340px}
+.pane .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.4s cubic-bezier(.2,.7,.1,1)}
+.pane.on .im img{transform:scale(1)}
+.pane .im span{position:absolute;left:0;bottom:0;background:var(--blue);color:#fff;font-family:var(--en);font-weight:700;font-size:15px;letter-spacing:.12em;padding:12px 22px;text-transform:uppercase}
+.pane .tx{display:grid;grid-template-columns:1.25fr 1fr;gap:44px;padding-top:34px;align-items:start}
+.pane .tx p{font-size:20px;color:#2b3542;line-height:1.75}
+.pane .tx ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.pane .tx li{font-size:16px;padding:8px 16px;background:var(--soft);font-weight:600;color:#33404e}
+.pane .tx .go{margin-top:22px}
+
+/* vision */
+.vs{background:var(--soft)}
+.vs .g{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:60px;border-top:2px solid var(--ink)}
+.vs article{padding:44px 40px 50px 0;border-right:1px solid var(--line);position:relative}
+.vs article+article{padding-left:40px}
+.vs article:last-child{border-right:0}
+.vs .w{font-family:var(--en);font-weight:800;font-size:clamp(34px,3.4vw,54px);letter-spacing:-.03em;line-height:1.1;color:var(--blue)}
+.vs h3{font-size:24px;margin:10px 0 18px}
+.vs p{color:var(--sub);font-size:18px}
+.vs .q{font-family:var(--en);font-weight:600;font-size:clamp(18px,1.6vw,23px);color:var(--navy);letter-spacing:-.01em;line-height:1.5;margin-top:16px;max-width:820px}
+
+/* numbers */
+.nb{background:var(--blue);color:#fff;position:relative;overflow:hidden}
+.nb::before{content:"1979";position:absolute;right:-2%;bottom:-18%;font-family:var(--en);font-weight:800;font-size:34vw;line-height:1;letter-spacing:-.05em;color:rgba(255,255,255,.07)}
+.nb .wrap{position:relative;display:grid;grid-template-columns:repeat(4,1fr);padding-top:clamp(70px,7vw,110px);padding-bottom:clamp(70px,7vw,110px)}
+.nb div.c{padding:0 30px 0 0;border-right:1px solid rgba(255,255,255,.3)}
+.nb div.c+div.c{padding-left:36px}.nb div.c:last-child{border-right:0}
+.nb b{display:block;font-family:var(--en);font-weight:800;font-size:clamp(58px,6vw,98px);line-height:1.05;letter-spacing:-.04em}
+.nb b small{font-family:var(--sans);font-size:.36em;margin-left:6px;letter-spacing:-.02em}
+.nb b.k{font-family:var(--sans);font-size:clamp(44px,4.4vw,70px);line-height:1.42;letter-spacing:-.05em}
+.nb strong{display:block;font-size:21px;margin-top:14px}
+.nb span{font-size:17px;opacity:.88}
+
+/* finex */
+.fx .head{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:56px}
+.fx .head p{color:var(--sub)}
+.cards{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 max(var(--pad),calc((100vw - var(--w))/2 + var(--pad))) 6px;scroll-padding-left:max(var(--pad),calc((100vw - var(--w))/2 + var(--pad)))}
+.cards::-webkit-scrollbar{display:none}
+.card{flex:0 0 clamp(300px,27vw,400px);scroll-snap-align:start;background:var(--soft);display:flex;flex-direction:column;transition:background .3s}
+.card .ph{aspect-ratio:10/8;overflow:hidden;background:#e9e9ec}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.1,1)}
+.card:hover .ph img{transform:scale(1.07)}
+.card .bd{padding:28px 30px 34px;flex:1;display:flex;flex-direction:column}
+.card i{font-family:var(--en);font-style:normal;font-weight:700;font-size:15px;color:var(--blue)}
+.card h3{font-size:25px;margin:6px 0 12px}
+.card p{font-size:17px;color:var(--sub);line-height:1.65;flex:1}
+.card .go{margin-top:22px;font-size:17px}
+.cn{display:flex;gap:10px;justify-content:flex-end}
+.cn button{width:60px;height:60px;border:2px solid var(--ink);display:grid;place-items:center;transition:background .25s,color .25s}
+.cn button:hover{background:var(--ink);color:#fff}
+.cn .pv svg{transform:scaleX(-1)}
+
+/* talent */
+.tl{background:var(--navy);color:#fff}
+.tl .lab{color:#6cc5f5}
+.tl .head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:64px}
+.tl .head p{opacity:.8;max-width:420px}
+.kw{display:grid;grid-template-columns:repeat(8,1fr);border-top:1px solid rgba(255,255,255,.25);border-left:1px solid rgba(255,255,255,.25)}
+.kw div{padding:30px 20px 34px;border-right:1px solid rgba(255,255,255,.25);border-bottom:1px solid rgba(255,255,255,.25);min-height:300px;cursor:default;transition:background .35s}
+.kw b{display:block;font-family:var(--en);font-weight:800;font-size:clamp(60px,6.4vw,108px);line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.7);transition:color .35s,-webkit-text-stroke-color .35s}
+.kw em{display:block;font-style:normal;font-family:var(--en);font-weight:600;font-size:15px;letter-spacing:.04em;margin-top:22px;opacity:.7}
+.kw strong{display:block;font-size:23px;margin:2px 0 10px}
+.kw span{font-size:16px;line-height:1.6;opacity:.78;display:block}
+.kw div:hover,.kw div.on{background:var(--blue)}
+.kw div:hover b,.kw div.on b{color:#fff;-webkit-text-stroke-color:#fff}
+.kw div:hover span,.kw div.on span{opacity:1}
+
+/* workplace */
+.wp .g{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(36px,5vw,90px);align-items:center}
+.wp .ph{position:relative}
+.wp .ph .a{aspect-ratio:16/11;overflow:hidden}
+.wp .ph .a img{width:100%;height:116%;object-fit:cover;object-position:50% 100%}
+.wp .ph .b{position:absolute;right:-34px;bottom:-44px;width:44%;aspect-ratio:4/3;overflow:hidden;border:10px solid #fff}
+.wp .ph .b img{width:100%;height:100%;object-fit:cover;object-position:28% 50%}
+.wp .aw{display:inline-block;background:var(--navy);color:#fff;padding:14px 22px;font-size:18px;font-weight:700;margin:26px 0 8px}
+.wp .aw small{display:block;font-weight:400;color:rgba(255,255,255,.8);font-size:16px}
+.wp p{color:var(--sub);margin-top:18px}
+.wp dl{margin:32px 0 36px;border-top:2px solid var(--ink)}
+.wp dl div{display:grid;grid-template-columns:130px 1fr;padding:17px 0;border-bottom:1px solid var(--line);font-size:18px}
+.wp dt{font-weight:800}.wp dd{color:#33404e}
+
+/* news */
+.nw{background:var(--soft)}
+.nw .head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:54px}
+.nw .g{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.nw article{background:#fff;transition:transform .35s,box-shadow .35s}
+.nw article:hover{transform:translateY(-8px);box-shadow:0 24px 40px -24px rgba(11,37,64,.35)}
+.nw .im{aspect-ratio:4/3;overflow:hidden;background:#fff}
+.nw .im img{width:100%;height:100%;object-fit:cover}
+.nw .bd{padding:24px 26px 30px}
+.nw time{font-family:var(--en);font-weight:600;font-size:15px;color:var(--blue2)}
+.nw h3{font-size:21px;line-height:1.5;margin-top:8px;font-weight:700;letter-spacing:-.03em}
+
+/* contact */
+.ct .g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:0;border:1px solid var(--line)}
+.ct .tx{padding:clamp(40px,4.4vw,72px)}
+.ct .tel{display:block;font-family:var(--en);font-weight:800;font-size:clamp(40px,4vw,64px);letter-spacing:-.03em;color:var(--blue2);margin:26px 0 6px;line-height:1.1}
+.ct dl{margin:30px 0 38px}
+.ct dl div{display:grid;grid-template-columns:70px 1fr;padding:9px 0;font-size:19px}
+.ct dt{font-weight:800}
+.ct .ph{position:relative;min-height:440px;overflow:hidden}
+.ct .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ct .bt{display:flex;gap:10px;flex-wrap:wrap}
+
+footer{background:#0a1a2c;color:rgba(255,255,255,.66);font-size:16px;padding:54px 0 60px;margin-top:clamp(90px,9vw,150px)}
+footer .wrap{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;align-items:flex-end}
+footer img{height:24px;margin-bottom:22px}
+footer nav{display:flex;gap:24px;color:#fff;margin-bottom:12px;font-weight:600}
+footer .fm{border:1px solid rgba(255,255,255,.35);padding:13px 22px;color:#fff;display:inline-flex;gap:30px}
+
+.tag{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:60;background:var(--ink);color:#fff;font-size:13px;padding:14px 8px;display:flex;gap:10px;align-items:center;writing-mode:vertical-rl}
+.tag b{color:#6cc5f5}.tag a{text-decoration:underline;text-underline-offset:3px}
+
+.js [data-r]{opacity:0;transform:translateY(32px)}
+@media (max-width:1100px){
+  .gnb,.mega{display:none}
+  .hero{grid-template-columns:1fr;height:auto;max-height:none}.hero .rt{height:56vw;order:-1}.hero .lt{padding:44px var(--pad) 50px}
+  .quick .wrap,.vs .g,.nw .g{grid-template-columns:1fr 1fr}.quick a{padding:22px 16px;font-size:18px}.quick a .ar{display:none}
+  .bz .g,.wp .g,.ct .g,.fx .head{grid-template-columns:1fr}
+  .bz .head,.tl .head,.nw .head{flex-direction:column;align-items:flex-start}
+  .panes{min-height:720px}.pane .tx{grid-template-columns:1fr;gap:20px}
+  .vs article{padding:30px 20px 30px 0!important;border-right:0}
+  .nb .wrap{grid-template-columns:1fr 1fr;gap:40px 0}.nb div.c:nth-child(2){border-right:0}.nb div.c:nth-child(3){padding-left:0}
+  .kw{grid-template-columns:repeat(2,1fr)}.kw div{min-height:0}
+  .wp .ph .b{right:0}
+}
+.btn,.pill,.go{white-space:nowrap}
+@media (max-width:640px){body{font-size:17px}:root{--hh:68px}.hd .ut .lg{display:none}.hd .logo img{height:23px}.pill{height:42px;padding:0 16px;font-size:15px}.btn{height:56px;padding:0 22px;font-size:17px}.hero .bt{flex-wrap:wrap}.hero .since{padding:12px 16px 10px}.hero .since b{font-size:34px}.hero .since span{font-size:13px}.hero .copy{min-height:250px}.quick a small,.quick a .ar{display:none}.quick a{gap:12px;padding:18px 12px;font-size:17px}.quick a .ic{width:42px;height:42px}.nw .g,.vs .g{grid-template-columns:1fr}.vs article{border-bottom:1px solid var(--line)}.panes{min-height:780px}.wp dl div{grid-template-columns:1fr;gap:2px}.ct dl div{grid-template-columns:54px 1fr;font-size:17px}.kw b{font-size:64px}.nb .wrap{grid-template-columns:1fr}.nb div.c{border-right:0;padding-left:0!important}}
+footer nav{flex-wrap:wrap}footer .wrap>div{min-width:0;max-width:100%}
+</style>
+</head>
+<body>
+
+<header class="hd">
+  <div class="in">
+    <a class="logo" href="#top" aria-label="강운공업주식회사"><img src="../assets/img/logo.png" alt="강운공업주식회사"></a>
+    <ul class="gnb">
+      <li><a href="#vision">회사소개</a></li>
+      <li><a href="#vision">ESG</a></li>
+      <li><a href="#business">사업영역</a></li>
+      <li><a href="#contact">고객지원</a></li>
+      <li><a href="#talent">채용정보</a></li>
+    </ul>
+    <div class="ut"><span class="lg"><b>KOR</b> / ENG</span><a class="pill" href="#contact">문의하기</a></div>
+  </div>
+  <div class="mega"><div class="in2">
+    <div class="mt">보이지 않는 곳에서<br>지키겠습니다<small>강운공업주식회사, Since 1979</small></div>
+    <div><h4>회사소개</h4><ul><li><a href="#">CEO 인사말</a></li><li><a href="#vision">경영이념 및 비전</a></li><li><a href="#">연혁</a></li><li><a href="#">인증 및 특허</a></li><li><a href="#news">강운소식</a></li><li><a href="#contact">오시는 길</a></li></ul></div>
+    <div><h4>ESG</h4><ul><li><a href="#">ESG 경영</a></li></ul></div>
+    <div><h4>사업영역</h4><ul><li><a href="#business">방산</a></li><li><a href="#business">공장 자동화 설비</a></li><li><a href="#finex">자동 소화 시스템</a></li><li><a href="#business">R&amp;D</a></li></ul></div>
+    <div><h4>고객지원</h4><ul><li><a href="#">자주하는 질문</a></li><li><a href="#contact">문의하기</a></li><li><a href="#">자료실</a></li><li><a href="#contact">담당자 연락처</a></li></ul></div>
+    <div><h4>채용정보</h4><ul><li><a href="#">채용공고</a></li><li><a href="#talent">인재상</a></li><li><a href="#workplace">복리후생</a></li></ul></div>
+  </div></div>
+</header>
+
+<main id="top">
+<section class="hero" id="hero">
+  <div class="lt">
+    <div class="copy">
+      <div class="cp on"><div class="lab">Innovation</div><h1>혁신을 통해<br>성장하는 기업</h1><p>방산, 공장 자동화 설비, 자동 소화시스템의 선도기업</p></div>
+      <div class="cp"><div class="lab">ESG</div><h1>더 나은 미래를 위해<br>고민하는 기업</h1><p>미래 세대와 함께하는 친환경 기업</p></div>
+      <div class="cp"><div class="lab">Trust</div><h1>신뢰를 통해 50년을<br>고객과 함께한 기업</h1><p>100년을 향해 새롭게 달려가는 젊은 기업</p></div>
+    </div>
+    <div class="bt">
+      <a class="btn b" href="#business">사업영역 보기 <svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></a>
+      <a class="btn" href="#vision">회사소개</a>
+    </div>
+    <div class="nav" id="hnav"><button class="on"><i></i>01</button><button><i></i>02</button><button><i></i>03</button></div>
+  </div>
+  <div class="rt">
+    <div class="sl on"><img src="../assets/img/hq-day.webp" alt="강운공업 본사" style="object-position:72% 50%"></div>
+    <div class="sl"><img src="../assets/img/campus.webp" alt="강운공업 본사 전경" style="object-position:64% 50%"></div>
+    <div class="sl"><img src="../assets/img/lobby.webp" alt="강운공업 본사 로비" style="object-position:40% 100%"></div>
+    <div class="since"><b>1979</b><span>공장 자동화 설비<br>전문기업으로 출범</span></div>
+  </div>
+</section>
+
+<nav class="quick"><div class="wrap">
+  <a href="#contact"><span class="ic"><svg viewBox="0 0 26 26"><path d="M3 6h20v14H3zM3 7l10 8 10-8"/></svg></span><span>문의하기<small>설비와 제품 상담</small></span><svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></a>
+  <a href="#"><span class="ic"><svg viewBox="0 0 26 26"><path d="M6 3h10l5 5v15H6zM16 3v5h5M9 14h8M9 18h8"/></svg></span><span>자료실<small>카탈로그, 인증서</small></span><svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></a>
+  <a href="#contact"><span class="ic"><svg viewBox="0 0 26 26"><path d="M7 3h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A18 18 0 015 5a2 2 0 012-2z"/></svg></span><span>담당자 연락처<small>사업 분야별 안내</small></span><svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></a>
+  <a href="#contact"><span class="ic"><svg viewBox="0 0 26 26"><path d="M13 23s8-7 8-13a8 8 0 10-16 0c0 6 8 13 8 13z"/><circle cx="13" cy="10" r="3"/></svg></span><span>오시는 길<small>인천 주안산업단지</small></span><svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></a>
+</div></nav>
+
+<section class="sec bz" id="business">
+  <div class="wrap">
+    <div class="head"><div><div class="lab" data-r>Business</div><h2 class="tt" data-r>보이지 않는 곳에서<br>지키겠습니다</h2></div><p data-r>설계, 제작, 설치, 양산에 이르기까지. 강운은 고객이 만족할 때까지 최선을 다합니다.</p></div>
+    <div class="g" data-r>
+      <div class="tabs" id="tabs">
+        <button class="on">방산<svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></button>
+        <button>공장 자동화 설비<svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></button>
+        <button>자동 소화시스템<svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></button>
+        <button>R&amp;D<svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></button>
+      </div>
+      <div class="panes" id="panes">
+        <div class="pane on"><div class="im"><img src="../assets/img/def-hero.webp" alt="" style="object-position:62% 50%"><span>Defence</span></div>
+          <div class="tx"><div><p>40여 년간의 방산 설비 설계·제작 노하우를 바탕으로 로켓, 탄약의 창정비, 비군사화 등 방산 설비 분야에서 자리매김하고 있습니다.</p><a class="go" href="#">방산 자세히 보기 <svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></a></div>
+          <ul><li>ROCKET</li><li>ROCKET POD</li><li>SHELL</li><li>HAND GRENADE</li><li>40MM BOMBLET</li><li>창정비</li><li>비군사화</li></ul></div></div>
+        <div class="pane"><div class="im"><img src="../assets/img/fac-5.webp" alt=""><span>Factory Automation System</span></div>
+          <div class="tx"><div><p>1979년부터 시작된 공장자동화 분야의 노하우는 고객 여러분께 신뢰와 믿음을 드립니다. 설계, 제작, 설치, 양산까지 함께합니다.</p><a class="go" href="#">공장 자동화 설비 자세히 보기 <svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></a></div>
+          <ul><li>산업용 화학 제조 장비</li><li>MINING EXPLOSIVE</li><li>광케이블 제조설비</li><li>시험 장비</li><li>자동차 부품 조립장비</li></ul></div></div>
+        <div class="pane"><div class="im"><img src="../assets/img/fire-hero.webp" alt="" style="object-position:82% 50%"><span>Automatic Fire Extinguishing System</span></div>
+          <div class="tx"><div><p>(주)한화의 방위산업 및 우주항공 분야 첨단기술을 기반으로 국내 최초로 고체에어로졸 자동소화시스템을 개발하였으며, 소화약제 국산화로 관련 산업을 선도하고 있습니다.</p><a class="go" href="#finex">자동 소화시스템 자세히 보기 <svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></a></div>
+          <ul><li>단독형</li><li>연동형</li><li>전기식</li><li>휴대용 투척식</li><li>선박용 무인기관실</li></ul></div></div>
+        <div class="pane"><div class="im"><img src="../assets/img/rd-3.webp" alt=""><span>Research &amp; Development</span></div>
+          <div class="tx"><div><p>국내 최초로 고체에어로졸 소화약제를 독자 개발한 강운의 연구진은 이차전지·ESS를 포함한 다양한 분야로 적용범위를 넓히기 위해 끊임없이 연구 개발하고 있습니다.</p><a class="go" href="#">R&amp;D 자세히 보기 <svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></a></div>
+          <ul><li>이차전지 및 ESS 화재</li><li>센서 및 제어시스템</li><li>디지털 트윈</li></ul></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec vs" id="vision">
+  <div class="wrap">
+    <div class="lab" data-r>Management Philosophy</div>
+    <h2 class="tt" data-r>경영이념 및 비전</h2>
+    <p class="q" data-r>We deliver sustainability for your Life via Innovation, ESG, and Trust</p>
+    <div class="g">
+      <article data-r><div class="w">Innovation</div><h3>혁신</h3><p>끊임없는 혁신과 기술개발을 통해 성장하는 강운공업은 방산, 공장자동화설비, 자동소화시스템 분야의 선도기업이 되겠습니다.</p></article>
+      <article data-r><div class="w">ESG</div><h3>사회적 책무</h3><p>더 나은 미래와 세상을 위해 고민하는 강운공업은 함께할 미래 세대를 위해 사회적 책무를 다하는 친환경 기업이 되겠습니다.</p></article>
+      <article data-r><div class="w">Trust</div><h3>신뢰</h3><p>신뢰를 통해 50년을 고객과 함께한 강운공업은 앞으로의 100년을 향해 새롭게 달려가는 젊은 기업이 되겠습니다.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="nb">
+  <div class="wrap">
+    <div class="c" data-r><b>1979</b><strong>강운기공사 설립</strong><span>서울 문래동에서 출범</span></div>
+    <div class="c" data-r><b>4<small>회</small></b><strong>(주)한화 최우수 기업 선정</strong><span>2012, 2013, 2021, 2022</span></div>
+    <div class="c" data-r><b>S<small>등급</small></b><strong>2026 협력회사 정기평가</strong><span>한화에어로스페이스 최우수</span></div>
+    <div class="c" data-r><b class="k">국내 최초</b><strong>고체에어로졸 자동소화시스템</strong><span>2020 국방부 우수상용품 선정</span></div>
+  </div>
+</section>
+
+<section class="sec fx" id="finex">
+  <div class="wrap">
+    <div class="head"><div><div class="lab" data-r>FineX Automatic Fire Extinguishing</div><h2 class="tt" data-r>불이 나면, 스스로 끕니다</h2></div>
+      <div data-r><p>고체에어로졸 소화기는 인체에 무해하고 오존층 파괴지수가 zero인 친환경 자동소화 시스템입니다.</p><div class="cn" style="margin-top:24px"><button class="pv" aria-label="이전"><svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></button><button class="nx" aria-label="다음"><svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></button></div></div></div>
+  </div>
+  <div class="cards" id="cards">
+    <article class="card"><div class="ph"><img src="../assets/img/finex-8.webp" alt=""></div><div class="bd"><h3>단독형 자동 소화기</h3><p>별도의 감지기, 전기수신 장치와 전원공급 없이 감지부터 화재 진압까지 독자적으로 할 수 있습니다.</p><a class="go" href="#">자세히 보기 <svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></a></div></article>
+    <article class="card"><div class="ph"><img src="../assets/img/finex-4.webp" alt=""></div><div class="bd"><h3>연동형 자동 소화기</h3><p>자가감지기가 열을 감지해 여러 개의 소화기로 신호를 보내, 더 넓은 공간을 전원공급 없이 진압합니다.</p><a class="go" href="#">자세히 보기 <svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></a></div></article>
+    <article class="card"><div class="ph"><img src="../assets/img/finex-6.webp" alt=""></div><div class="bd"><h3>전기식 자동 소화기</h3><p>열, 연기, 불꽃 감지기와 연동된 화재 수신반이 화재를 감지하면 전기적 신호로 화재를 진압합니다.</p><a class="go" href="#">자세히 보기 <svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></a></div></article>
+    <article class="card"><div class="ph"><img src="../assets/img/finex-2.webp" alt=""></div><div class="bd"><h3>휴대용 투척식 소화기</h3><p>국내 최초로 개발된 고체에어로졸 투척식 소화기. 발화점에 직접 투척해 초기 진압과 확산 억제가 가능합니다.</p><a class="go" href="#">자세히 보기 <svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></a></div></article>
+    <article class="card"><div class="ph"><img src="../assets/img/finex-7.webp" alt=""></div><div class="bd"><h3>선박용 무인기관실 자동소화장치</h3><p>별도의 감지기, 전기수신 장치와 전원 공급 없이 감지부터 화재진압까지 독자적으로 할 수 있습니다.</p><a class="go" href="#">자세히 보기 <svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></a></div></article>
+  </div>
+</section>
+
+<section class="sec tl" id="talent">
+  <div class="wrap">
+    <div class="head"><div><div class="lab" data-r>Talent</div><h2 class="tt" data-r>강운은 우리라는<br>하나의 가치를 공유합니다</h2></div><p data-r>이름 여덟 글자에 담은 강운공업의 인재상입니다.</p></div>
+    <div class="kw" id="kw" data-r>
+      <div class="on"><b>K</b><em>Knowledge</em><strong>지식</strong><span>전문적 지식을 갖춘 인재</span></div>
+      <div><b>A</b><em>Action</em><strong>실천</strong><span>능동적으로 실천하고 행동하는 인재</span></div>
+      <div><b>N</b><em>Nature</em><strong>자연</strong><span>자연의 가치를 극대화하며 지속성장을 위해 노력하는 인재</span></div>
+      <div><b>G</b><em>Growth</em><strong>성장</strong><span>현재에 안주하지 않고 미래를 향해 성장하는 인재</span></div>
+      <div><b>W</b><em>Winner</em><strong>승자</strong><span>공정한 과정 속 경쟁에서 승리하는 인재</span></div>
+      <div><b>O</b><em>Objective</em><strong>목표</strong><span>명확한 목표를 갖고 달성하려는 인재</span></div>
+      <div><b>O</b><em>Ownership</em><strong>주인의식</strong><span>주인의식을 바탕으로 업무에 책임감을 가진 인재</span></div>
+      <div><b>N</b><em>Neighbor</em><strong>동료</strong><span>주변과 함께 성장하고 발전하는 인재</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec wp" id="workplace">
+  <div class="wrap g">
+    <div class="ph" data-r><div class="a"><img src="../assets/img/lobby.webp" alt="강운공업 본사 로비" data-par></div><div class="b"><img src="../assets/img/office.webp" alt="사무공간"></div></div>
+    <div>
+      <div class="lab" data-r>Workplace</div>
+      <h2 class="tt" data-r>인천에서 가장<br>아름다운 공장</h2>
+      <div class="aw" data-r>2022 인천광역시 건축상 우수상<small>인천에서 가장 아름다운 공장 어워드</small></div>
+      <dl data-r>
+        <div><dt>사내 편의시설</dt><dd>카페테리아, 헬스장, 스크린골프장, 레크레이션룸, 노래방/연주실</dd></div>
+        <div><dt>보상과 성장</dt><dd>성과공유제도, 우수사원 포상, 제안제도, 학자금 지원</dd></div>
+        <div><dt>사내활동</dt><dd>사내 동호회 지원, 가족동반 음악회, 야유회, 워크샵</dd></div>
+      </dl>
+      <a class="go" href="#" data-r>복리후생 보기 <svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec nw" id="news">
+  <div class="wrap">
+    <div class="head"><div><div class="lab" data-r>Press</div><h2 class="tt" data-r>강운공업의 소식을 알려드립니다</h2></div><a class="go" href="#" data-r>전체 보기 <svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></a></div>
+    <div class="g">
+      <article data-r><a href="#"><div class="im"><img src="../assets/img/news-1.webp" alt=""></div><div class="bd"><time>2026.11.20</time><h3>2026년 사랑의 연탄 나르기, 강운공업(주) &amp; (주)강운파인엑스</h3></div></a></article>
+      <article data-r><a href="#"><div class="im"><img src="../assets/img/news-2.webp" alt=""></div><div class="bd"><time>2026.10.14</time><h3>2026년 찾아가는 산단 문화 콘서트, 강운공업 구내식당</h3></div></a></article>
+      <article data-r><a href="#"><div class="im"><img src="../assets/img/plaque.webp" alt="" style="object-fit:contain;padding:14px"></div><div class="bd"><time>2026.10.02</time><h3>협력회사 S등급(최우수) 상패</h3></div></a></article>
+      <article data-r><a href="#"><div class="im"><img src="../assets/img/news-4.webp" alt=""></div><div class="bd"><time>2026.09.14</time><h3>2026년 송도맥주축제 임직원 참석</h3></div></a></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec ct" id="contact" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="g" data-r>
+      <div class="tx">
+        <div class="lab">Contact</div>
+        <h2 class="tt">무엇이든 편하게<br>문의해 주세요</h2>
+        <a class="tel" href="tel:0328205000">032-820-5000</a>
+        <dl><div><dt>주소</dt><dd>인천광역시 미추홀구 주염로73번길 17 (주안동)</dd></div><div><dt>팩스</dt><dd>032-820-5001</dd></div><div><dt>메일</dt><dd>kwic@kangwoon.co.kr</dd></div></dl>
+        <div class="bt"><a class="btn b" href="#">문의하기 <svg class="ar" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 6h22M17 1l5 5-5 5"/></svg></a><a class="btn" href="https://map.naver.com/p/search/%EA%B0%95%EC%9A%B4%EA%B3%B5%EC%97%85" target="_blank" rel="noopener">오시는 길</a></div>
+      </div>
+      <div class="ph"><img src="../assets/img/aerial.webp" alt="인천 주안산업단지 내 강운공업 본사"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><img src="../assets/img/logo-white.png" alt="강운공업주식회사"><nav><a href="#">개인정보처리방침</a><a href="#">저작권정책</a><a href="#">이메일주소무단수집거부</a></nav>
+      <p>(22122) 인천광역시 미추홀구 주염로73번길 17(주안동)　TEL 032-820-5000　FAX 032-820-5001</p><p>COPYRIGHT © KangWoon. All Rights Reserved.</p></div>
+    <a class="fm" href="#">관련사 강운FINEX <span>+</span></a>
+  </div>
+</footer>
+
+<div class="tag"><b>시안 C</b> 밝은 신뢰형 <a href="../">다른 시안 보기</a></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+(function(){
+  // hero slider
+  var hero=document.getElementById('hero'),cps=hero.querySelectorAll('.cp'),sls=hero.querySelectorAll('.sl'),nb=hero.querySelectorAll('#hnav button'),cur=0,tm;
+  function show(n){if(n===cur)return;var prev=cur;cur=n;
+    [].forEach.call(sls,function(s,i){s.classList.remove('was');if(i===prev)s.classList.add('was');s.classList.toggle('on',i===n)});
+    [].forEach.call(cps,function(c,i){c.classList.toggle('on',i===n)});
+    [].forEach.call(nb,function(b,i){b.classList.remove('on');void b.offsetWidth;if(i===n)b.classList.add('on')});
+    setTimeout(function(){sls[prev].classList.remove('was')},1200)}
+  function auto(){clearInterval(tm);tm=setInterval(function(){show((cur+1)%3)},6000)}
+  [].forEach.call(nb,function(b,i){b.addEventListener('click',function(){show(i);auto()})});auto();
+
+  // tabs
+  var tb=document.querySelectorAll('#tabs button'),pn=document.querySelectorAll('#panes .pane');
+  [].forEach.call(tb,function(b,i){function on(){[].forEach.call(tb,function(x,j){x.classList.toggle('on',i===j)});[].forEach.call(pn,function(x,j){x.classList.toggle('on',i===j)})}b.addEventListener('click',on);b.addEventListener('mouseenter',on)});
+
+  // cards
+  var cards=document.getElementById('cards');
+  function cw(){return cards.querySelector('.card').getBoundingClientRect().width+22}
+  document.querySelector('.cn .nx').onclick=function(){cards.scrollBy({left:cw(),behavior:'smooth'})};
+  document.querySelector('.cn .pv').onclick=function(){cards.scrollBy({left:-cw(),behavior:'smooth'})};
+
+  // talent letters
+  var kw=document.querySelectorAll('#kw div'),ki=0,kt=setInterval(function(){ki=(ki+1)%kw.length;[].forEach.call(kw,function(d,i){d.classList.toggle('on',i===ki)})},1800);
+  document.getElementById('kw').addEventListener('mouseenter',function(){clearInterval(kt);[].forEach.call(kw,function(d){d.classList.remove('on')})});
+
+  if(/[?&]shot/.test(location.search)){var tg=document.querySelector('.tag');if(tg)tg.style.display='none';[].forEach.call(document.querySelectorAll('#mf span'),function(s){s.classList.add('on')});return}
+  if(!window.gsap||!window.ScrollTrigger)return;
+  gsap.registerPlugin(ScrollTrigger);
+  var reduce=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  if(window.Lenis&&!reduce){var lenis=new Lenis({duration:1.1});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(function(t){lenis.raf(t*1000)});gsap.ticker.lagSmoothing(0);
+    document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var id=a.getAttribute('href');if(id.length>1&&document.querySelector(id)){e.preventDefault();lenis.scrollTo(id,{offset:-92})}else if(id==='#'){e.preventDefault()}})})}
+  if(reduce)return;
+  document.documentElement.classList.add('js');
+  gsap.from('.hero .lt > *',{opacity:0,y:30,duration:1,ease:'power3.out',stagger:.12,delay:.15});
+  gsap.from('.quick a',{opacity:0,y:20,duration:.8,ease:'power3.out',stagger:.08,delay:.7});
+  ScrollTrigger.batch('[data-r]',{start:'top 88%',once:true,onEnter:function(els){gsap.to(els,{opacity:1,y:0,duration:1,ease:'power3.out',stagger:.08,overwrite:true})}});
+  gsap.utils.toArray('[data-par]').forEach(function(img){gsap.fromTo(img,{yPercent:-12},{yPercent:0,ease:'none',scrollTrigger:{trigger:img.parentNode,start:'top bottom',end:'bottom top',scrub:true}})});
+})();
+</script>
+</body>
+</html>
